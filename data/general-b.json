@@ -1,0 +1,1752 @@
+[
+  {
+    "id": "g251",
+    "en": "Which bus goes downtown?",
+    "es": "¿Qué camión va al centro?",
+    "category": "Transportation",
+    "difficulty": 1
+  },
+  {
+    "id": "g252",
+    "en": "Where can I reload my transit card?",
+    "es": "¿Dónde puedo recargar mi tarjeta de transporte?",
+    "category": "Transportation",
+    "difficulty": 1
+  },
+  {
+    "id": "g253",
+    "en": "I'll get off at the next stop.",
+    "es": "Me bajo en la próxima parada.",
+    "category": "Transportation",
+    "difficulty": 1
+  },
+  {
+    "id": "g254",
+    "en": "Does this train stop at the airport?",
+    "es": "¿Este tren para en el aeropuerto?",
+    "category": "Transportation",
+    "difficulty": 1
+  },
+  {
+    "id": "g255",
+    "en": "I missed the last bus.",
+    "es": "Se me fue el último camión.",
+    "category": "Transportation",
+    "difficulty": 1
+  },
+  {
+    "id": "g256",
+    "en": "Can you drop me off at the corner?",
+    "es": "¿Me dejas en la esquina?",
+    "category": "Transportation",
+    "difficulty": 1
+  },
+  {
+    "id": "g257",
+    "en": "I'm waiting for my ride.",
+    "es": "Estoy esperando a que pasen por mí.",
+    "category": "Transportation",
+    "difficulty": 1
+  },
+  {
+    "id": "g258",
+    "en": "Traffic is barely moving.",
+    "es": "El tráfico casi no avanza.",
+    "category": "Transportation",
+    "difficulty": 1
+  },
+  {
+    "id": "g259",
+    "en": "Should we take the freeway?",
+    "es": "¿Nos vamos por la autopista?",
+    "category": "Transportation",
+    "difficulty": 1
+  },
+  {
+    "id": "g260",
+    "en": "Is there a bike rack around here?",
+    "es": "¿Hay dónde dejar la bici por aquí?",
+    "category": "Transportation",
+    "difficulty": 1
+  },
+  {
+    "id": "g261",
+    "en": "How much is the fare?",
+    "es": "¿Cuánto cuesta el pasaje?",
+    "category": "Transportation",
+    "difficulty": 2
+  },
+  {
+    "id": "g262",
+    "en": "Does this bus run on Sundays?",
+    "es": "¿Pasa este camión los domingos?",
+    "category": "Transportation",
+    "difficulty": 2
+  },
+  {
+    "id": "g263",
+    "en": "Let's share a ride home.",
+    "es": "Vámonos juntos a casa en el mismo carro.",
+    "category": "Transportation",
+    "difficulty": 2
+  },
+  {
+    "id": "g264",
+    "en": "My car won't start.",
+    "es": "Mi carro no prende.",
+    "category": "Transportation",
+    "difficulty": 2
+  },
+  {
+    "id": "g265",
+    "en": "I need to put air in this tire.",
+    "es": "Necesito echarle aire a esta llanta.",
+    "category": "Transportation",
+    "difficulty": 2
+  },
+  {
+    "id": "g266",
+    "en": "Do I pay when I get on?",
+    "es": "¿Pago al subir?",
+    "category": "Transportation",
+    "difficulty": 2
+  },
+  {
+    "id": "g267",
+    "en": "I got on the wrong train.",
+    "es": "Me subí al tren equivocado.",
+    "category": "Transportation",
+    "difficulty": 2
+  },
+  {
+    "id": "g268",
+    "en": "Where do I change trains?",
+    "es": "¿Dónde cambio de tren?",
+    "category": "Transportation",
+    "difficulty": 2
+  },
+  {
+    "id": "g269",
+    "en": "I'll pick you up at the entrance.",
+    "es": "Paso por ti a la entrada.",
+    "category": "Transportation",
+    "difficulty": 2
+  },
+  {
+    "id": "g270",
+    "en": "The bus was so full I couldn't get on.",
+    "es": "El camión venía tan lleno que no me pude subir.",
+    "category": "Transportation",
+    "difficulty": 2
+  },
+  {
+    "id": "g271",
+    "en": "Text me when you're a block away.",
+    "es": "Mándame un mensaje cuando estés a una cuadra.",
+    "category": "Transportation",
+    "difficulty": 3
+  },
+  {
+    "id": "g272",
+    "en": "The nearest station is closed today.",
+    "es": "Hoy está cerrada la estación más cercana.",
+    "category": "Transportation",
+    "difficulty": 3
+  },
+  {
+    "id": "g273",
+    "en": "We can walk if the bus takes too long.",
+    "es": "Si tarda mucho el camión, nos podemos ir caminando.",
+    "category": "Transportation",
+    "difficulty": 3
+  },
+  {
+    "id": "g274",
+    "en": "I usually leave early to beat traffic.",
+    "es": "Suelo salir temprano para evitar el tráfico.",
+    "category": "Transportation",
+    "difficulty": 3
+  },
+  {
+    "id": "g275",
+    "en": "If I'd known there was traffic, I would've taken the train.",
+    "es": "Si hubiera sabido que había tráfico, me habría ido en tren.",
+    "category": "Transportation",
+    "difficulty": 3
+  },
+  {
+    "id": "g276",
+    "en": "I'm just looking, thanks.",
+    "es": "Nomás estoy viendo, gracias.",
+    "category": "Shopping",
+    "difficulty": 1
+  },
+  {
+    "id": "g277",
+    "en": "Do you have this in another size?",
+    "es": "¿Tienen esto en otra talla?",
+    "category": "Shopping",
+    "difficulty": 1
+  },
+  {
+    "id": "g278",
+    "en": "How much are those shoes?",
+    "es": "¿Cuánto cuestan esos zapatos?",
+    "category": "Shopping",
+    "difficulty": 1
+  },
+  {
+    "id": "g279",
+    "en": "Where are the fitting rooms?",
+    "es": "¿Dónde están los probadores?",
+    "category": "Shopping",
+    "difficulty": 1
+  },
+  {
+    "id": "g280",
+    "en": "Can I try this jacket on?",
+    "es": "¿Me puedo probar esta chamarra?",
+    "category": "Shopping",
+    "difficulty": 1
+  },
+  {
+    "id": "g281",
+    "en": "These pants are too tight.",
+    "es": "Me aprieta este pantalón.",
+    "category": "Shopping",
+    "difficulty": 1
+  },
+  {
+    "id": "g282",
+    "en": "I'll take the blue one.",
+    "es": "Me llevo el azul.",
+    "category": "Shopping",
+    "difficulty": 1
+  },
+  {
+    "id": "g283",
+    "en": "Do you sell batteries here?",
+    "es": "¿Aquí venden pilas?",
+    "category": "Shopping",
+    "difficulty": 1
+  },
+  {
+    "id": "g284",
+    "en": "Can I pay with my phone?",
+    "es": "¿Puedo pagar con el celular?",
+    "category": "Shopping",
+    "difficulty": 1
+  },
+  {
+    "id": "g285",
+    "en": "I brought my own bag.",
+    "es": "Traje mi propia bolsa.",
+    "category": "Shopping",
+    "difficulty": 1
+  },
+  {
+    "id": "g286",
+    "en": "Do you have change for a hundred?",
+    "es": "¿Tiene cambio de cien?",
+    "category": "Shopping",
+    "difficulty": 2
+  },
+  {
+    "id": "g287",
+    "en": "Is the sale price already marked?",
+    "es": "¿La etiqueta ya tiene el precio de oferta?",
+    "category": "Shopping",
+    "difficulty": 2
+  },
+  {
+    "id": "g288",
+    "en": "I think you charged me twice.",
+    "es": "Creo que me cobró dos veces.",
+    "category": "Shopping",
+    "difficulty": 2
+  },
+  {
+    "id": "g289",
+    "en": "Could I get a gift receipt?",
+    "es": "¿Me puede dar un recibo de regalo?",
+    "category": "Shopping",
+    "difficulty": 2
+  },
+  {
+    "id": "g290",
+    "en": "How long do I have to return it?",
+    "es": "¿Cuánto tiempo tengo para devolverlo?",
+    "category": "Shopping",
+    "difficulty": 2
+  },
+  {
+    "id": "g291",
+    "en": "This zipper is broken.",
+    "es": "Este cierre está descompuesto.",
+    "category": "Shopping",
+    "difficulty": 2
+  },
+  {
+    "id": "g292",
+    "en": "Can you hold it for me until tomorrow?",
+    "es": "¿Me lo puede apartar hasta mañana?",
+    "category": "Shopping",
+    "difficulty": 2
+  },
+  {
+    "id": "g293",
+    "en": "Is there another store that carries it?",
+    "es": "¿Hay otra tienda donde lo vendan?",
+    "category": "Shopping",
+    "difficulty": 2
+  },
+  {
+    "id": "g294",
+    "en": "I left my shopping list at home.",
+    "es": "Dejé la lista de compras en la casa.",
+    "category": "Shopping",
+    "difficulty": 2
+  },
+  {
+    "id": "g295",
+    "en": "I'm looking for something that lasts longer.",
+    "es": "Busco algo que dure más.",
+    "category": "Shopping",
+    "difficulty": 2
+  },
+  {
+    "id": "g296",
+    "en": "I didn't realize it was sold separately.",
+    "es": "No sabía que se vendía por separado.",
+    "category": "Shopping",
+    "difficulty": 3
+  },
+  {
+    "id": "g297",
+    "en": "Let's compare prices before we decide.",
+    "es": "Comparemos precios antes de decidir.",
+    "category": "Shopping",
+    "difficulty": 3
+  },
+  {
+    "id": "g298",
+    "en": "I would've bought it if it had fit.",
+    "es": "Lo habría comprado si me hubiera quedado bien.",
+    "category": "Shopping",
+    "difficulty": 3
+  },
+  {
+    "id": "g299",
+    "en": "Could you let me know when it comes back in stock?",
+    "es": "¿Me avisa cuando lo vuelvan a tener?",
+    "category": "Shopping",
+    "difficulty": 3
+  },
+  {
+    "id": "g300",
+    "en": "If I order it today, when would it arrive?",
+    "es": "Si lo pido hoy, ¿cuándo llegaría?",
+    "category": "Shopping",
+    "difficulty": 3
+  },
+  {
+    "id": "g301",
+    "en": "What are you in the mood to eat?",
+    "es": "¿Qué se te antoja comer?",
+    "category": "Food at home",
+    "difficulty": 1
+  },
+  {
+    "id": "g302",
+    "en": "Do we have any tortillas left?",
+    "es": "¿Nos quedan tortillas?",
+    "category": "Food at home",
+    "difficulty": 1
+  },
+  {
+    "id": "g303",
+    "en": "I'm making eggs for breakfast.",
+    "es": "Voy a hacer huevos para el desayuno.",
+    "category": "Food at home",
+    "difficulty": 1
+  },
+  {
+    "id": "g304",
+    "en": "These avocados are still hard.",
+    "es": "Estos aguacates todavía están duros.",
+    "category": "Food at home",
+    "difficulty": 1
+  },
+  {
+    "id": "g305",
+    "en": "Want some more rice?",
+    "es": "¿Quieres más arroz?",
+    "category": "Food at home",
+    "difficulty": 1
+  },
+  {
+    "id": "g306",
+    "en": "I like my coffee without sugar.",
+    "es": "Me gusta el café sin azúcar.",
+    "category": "Food at home",
+    "difficulty": 1
+  },
+  {
+    "id": "g307",
+    "en": "The soup needs a little salt.",
+    "es": "A la sopa le falta un poquito de sal.",
+    "category": "Food at home",
+    "difficulty": 1
+  },
+  {
+    "id": "g308",
+    "en": "This salsa is really spicy.",
+    "es": "Esta salsa pica mucho.",
+    "category": "Food at home",
+    "difficulty": 1
+  },
+  {
+    "id": "g309",
+    "en": "Can you heat up the beans?",
+    "es": "¿Puedes calentar los frijoles?",
+    "category": "Food at home",
+    "difficulty": 1
+  },
+  {
+    "id": "g310",
+    "en": "I already ate at home.",
+    "es": "Ya comí en casa.",
+    "category": "Food at home",
+    "difficulty": 1
+  },
+  {
+    "id": "g311",
+    "en": "I'm saving this piece for later.",
+    "es": "Voy a guardar este pedazo para después.",
+    "category": "Food at home",
+    "difficulty": 2
+  },
+  {
+    "id": "g312",
+    "en": "How do you know when it's ripe?",
+    "es": "¿Cómo sabes cuándo ya está maduro?",
+    "category": "Food at home",
+    "difficulty": 2
+  },
+  {
+    "id": "g313",
+    "en": "Let the dough rest for a bit.",
+    "es": "Deja reposar la masa un rato.",
+    "category": "Food at home",
+    "difficulty": 2
+  },
+  {
+    "id": "g314",
+    "en": "I soaked the beans overnight.",
+    "es": "Dejé los frijoles en remojo toda la noche.",
+    "category": "Food at home",
+    "difficulty": 2
+  },
+  {
+    "id": "g315",
+    "en": "Should I peel the cucumber?",
+    "es": "¿Le quito la cáscara al pepino?",
+    "category": "Food at home",
+    "difficulty": 2
+  },
+  {
+    "id": "g316",
+    "en": "I almost burned the toast.",
+    "es": "Casi se me quema el pan tostado.",
+    "category": "Food at home",
+    "difficulty": 2
+  },
+  {
+    "id": "g317",
+    "en": "Can you pass me the lime squeezer?",
+    "es": "¿Me pasas el exprimidor de limones?",
+    "category": "Food at home",
+    "difficulty": 2
+  },
+  {
+    "id": "g318",
+    "en": "I don't have the recipe written down.",
+    "es": "No tengo la receta por escrito.",
+    "category": "Food at home",
+    "difficulty": 2
+  },
+  {
+    "id": "g319",
+    "en": "This reminds me of my grandma's cooking.",
+    "es": "Esto me recuerda a la comida de mi abuela.",
+    "category": "Food at home",
+    "difficulty": 2
+  },
+  {
+    "id": "g320",
+    "en": "We made enough for tomorrow's lunch.",
+    "es": "Hicimos suficiente para la comida de mañana.",
+    "category": "Food at home",
+    "difficulty": 2
+  },
+  {
+    "id": "g321",
+    "en": "If it gets too thick, add a little water.",
+    "es": "Si queda muy espeso, échale un poquito de agua.",
+    "category": "Food at home",
+    "difficulty": 3
+  },
+  {
+    "id": "g322",
+    "en": "I thought it needed more chili until I tasted it.",
+    "es": "Pensé que le faltaba chile hasta que lo probé.",
+    "category": "Food at home",
+    "difficulty": 3
+  },
+  {
+    "id": "g323",
+    "en": "How long do you leave it in the oven?",
+    "es": "¿Cuánto tiempo lo dejas en el horno?",
+    "category": "Food at home",
+    "difficulty": 3
+  },
+  {
+    "id": "g324",
+    "en": "I wish I could make tortillas like yours.",
+    "es": "Ojalá me salieran las tortillas como a ti.",
+    "category": "Food at home",
+    "difficulty": 3
+  },
+  {
+    "id": "g325",
+    "en": "Let's use what we have before buying more.",
+    "es": "Hay que usar lo que tenemos antes de comprar más.",
+    "category": "Food at home",
+    "difficulty": 3
+  },
+  {
+    "id": "g326",
+    "en": "Could I borrow your charger?",
+    "es": "¿Me prestas tu cargador?",
+    "category": "Practical requests",
+    "difficulty": 1
+  },
+  {
+    "id": "g327",
+    "en": "Can you hold this for a second?",
+    "es": "¿Me aguantas esto un momento?",
+    "category": "Practical requests",
+    "difficulty": 1
+  },
+  {
+    "id": "g328",
+    "en": "Please close the gate behind you.",
+    "es": "Por favor, cierra el portón al salir.",
+    "category": "Practical requests",
+    "difficulty": 1
+  },
+  {
+    "id": "g329",
+    "en": "Could you write down the address?",
+    "es": "¿Me anotas la dirección?",
+    "category": "Practical requests",
+    "difficulty": 1
+  },
+  {
+    "id": "g330",
+    "en": "Can I use your restroom?",
+    "es": "¿Puedo usar tu baño?",
+    "category": "Practical requests",
+    "difficulty": 1
+  },
+  {
+    "id": "g331",
+    "en": "Can you turn the music down a little?",
+    "es": "¿Le bajas tantito a la música?",
+    "category": "Practical requests",
+    "difficulty": 1
+  },
+  {
+    "id": "g332",
+    "en": "Could you take a picture of us?",
+    "es": "¿Nos tomas una foto?",
+    "category": "Practical requests",
+    "difficulty": 1
+  },
+  {
+    "id": "g333",
+    "en": "Can you move your bag a little?",
+    "es": "¿Puedes mover tu bolsa un poquito?",
+    "category": "Practical requests",
+    "difficulty": 1
+  },
+  {
+    "id": "g334",
+    "en": "Will you save my spot?",
+    "es": "¿Me guardas el lugar?",
+    "category": "Practical requests",
+    "difficulty": 1
+  },
+  {
+    "id": "g335",
+    "en": "Can you send me the link?",
+    "es": "¿Me mandas el enlace?",
+    "category": "Practical requests",
+    "difficulty": 1
+  },
+  {
+    "id": "g336",
+    "en": "Can you show me how this works?",
+    "es": "¿Me enseñas cómo funciona esto?",
+    "category": "Practical requests",
+    "difficulty": 2
+  },
+  {
+    "id": "g337",
+    "en": "Let me know if the package arrives.",
+    "es": "Avísame si llega el paquete.",
+    "category": "Practical requests",
+    "difficulty": 2
+  },
+  {
+    "id": "g338",
+    "en": "Could you speak closer to the microphone?",
+    "es": "¿Puedes hablar más cerca del micrófono?",
+    "category": "Practical requests",
+    "difficulty": 2
+  },
+  {
+    "id": "g339",
+    "en": "Would you mind opening the window?",
+    "es": "¿Te importaría abrir la ventana?",
+    "category": "Practical requests",
+    "difficulty": 2
+  },
+  {
+    "id": "g340",
+    "en": "Could you remind me before you leave?",
+    "es": "¿Me recuerdas antes de irte?",
+    "category": "Practical requests",
+    "difficulty": 2
+  },
+  {
+    "id": "g341",
+    "en": "Can you look after my dog this afternoon?",
+    "es": "¿Me cuidas al perro esta tarde?",
+    "category": "Practical requests",
+    "difficulty": 2
+  },
+  {
+    "id": "g342",
+    "en": "Would you give me a hand moving the couch?",
+    "es": "¿Me echas la mano para mover el sillón?",
+    "category": "Practical requests",
+    "difficulty": 2
+  },
+  {
+    "id": "g343",
+    "en": "Let's take turns carrying the box.",
+    "es": "Hay que turnarnos para cargar la caja.",
+    "category": "Practical requests",
+    "difficulty": 2
+  },
+  {
+    "id": "g344",
+    "en": "Can you make sure the door locks?",
+    "es": "¿Puedes asegurarte de que la puerta quede bien cerrada?",
+    "category": "Practical requests",
+    "difficulty": 2
+  },
+  {
+    "id": "g345",
+    "en": "Please tell me if I'm in the way.",
+    "es": "Por favor, dime si estorbo.",
+    "category": "Practical requests",
+    "difficulty": 2
+  },
+  {
+    "id": "g346",
+    "en": "Can I leave this here until I get back?",
+    "es": "¿Puedo dejar esto aquí hasta que regrese?",
+    "category": "Practical requests",
+    "difficulty": 3
+  },
+  {
+    "id": "g347",
+    "en": "Would it be possible to reschedule my appointment?",
+    "es": "¿Sería posible cambiar la fecha de mi cita?",
+    "category": "Practical requests",
+    "difficulty": 3
+  },
+  {
+    "id": "g348",
+    "en": "If you end up going, could you bring my jacket?",
+    "es": "Si al final vas, ¿me podrías traer mi chamarra?",
+    "category": "Practical requests",
+    "difficulty": 3
+  },
+  {
+    "id": "g349",
+    "en": "Could you explain that as if it were my first time?",
+    "es": "¿Me lo puedes explicar como si fuera mi primera vez?",
+    "category": "Practical requests",
+    "difficulty": 3
+  },
+  {
+    "id": "g350",
+    "en": "When you have a minute, could you walk me through the form?",
+    "es": "Cuando tengas un minuto, ¿me ayudas a llenar el formulario paso a paso?",
+    "category": "Practical requests",
+    "difficulty": 3
+  },
+  {
+    "id": "g351",
+    "en": "Yesterday I went to the beach.",
+    "es": "Ayer fui a la playa.",
+    "category": "Past events",
+    "difficulty": 1
+  },
+  {
+    "id": "g352",
+    "en": "We got home late.",
+    "es": "Llegamos tarde a casa.",
+    "category": "Past events",
+    "difficulty": 1
+  },
+  {
+    "id": "g353",
+    "en": "I lost my keys this morning.",
+    "es": "Esta mañana perdí mis llaves.",
+    "category": "Past events",
+    "difficulty": 1
+  },
+  {
+    "id": "g354",
+    "en": "I slept through my alarm.",
+    "es": "No oí el despertador y me quedé dormido.",
+    "category": "Past events",
+    "difficulty": 1
+  },
+  {
+    "id": "g355",
+    "en": "It rained all afternoon.",
+    "es": "Llovió toda la tarde.",
+    "category": "Past events",
+    "difficulty": 1
+  },
+  {
+    "id": "g356",
+    "en": "I ran into an old friend.",
+    "es": "Me encontré con un viejo amigo.",
+    "category": "Past events",
+    "difficulty": 1
+  },
+  {
+    "id": "g357",
+    "en": "The movie started right on time.",
+    "es": "La película empezó justo a tiempo.",
+    "category": "Past events",
+    "difficulty": 1
+  },
+  {
+    "id": "g358",
+    "en": "I used to live near here.",
+    "es": "Antes vivía cerca de aquí.",
+    "category": "Past events",
+    "difficulty": 1
+  },
+  {
+    "id": "g359",
+    "en": "We didn't have time to stop.",
+    "es": "No nos dio tiempo de parar.",
+    "category": "Past events",
+    "difficulty": 1
+  },
+  {
+    "id": "g360",
+    "en": "I forgot what I was going to say.",
+    "es": "Se me olvidó lo que iba a decir.",
+    "category": "Past events",
+    "difficulty": 1
+  },
+  {
+    "id": "g361",
+    "en": "How did the interview go?",
+    "es": "¿Cómo te fue en la entrevista?",
+    "category": "Past events",
+    "difficulty": 2
+  },
+  {
+    "id": "g362",
+    "en": "I was cooking when the power went out.",
+    "es": "Estaba cocinando cuando se fue la luz.",
+    "category": "Past events",
+    "difficulty": 2
+  },
+  {
+    "id": "g363",
+    "en": "When I got there, everyone had already left.",
+    "es": "Cuando llegué, ya se habían ido todos.",
+    "category": "Past events",
+    "difficulty": 2
+  },
+  {
+    "id": "g364",
+    "en": "I hadn't seen him in years.",
+    "es": "Hacía años que no lo veía.",
+    "category": "Past events",
+    "difficulty": 2
+  },
+  {
+    "id": "g365",
+    "en": "It turned out better than I expected.",
+    "es": "Salió mejor de lo que esperaba.",
+    "category": "Past events",
+    "difficulty": 2
+  },
+  {
+    "id": "g366",
+    "en": "We spent the whole morning looking for it.",
+    "es": "Nos pasamos toda la mañana buscándolo.",
+    "category": "Past events",
+    "difficulty": 2
+  },
+  {
+    "id": "g367",
+    "en": "What did you think the first time you saw it?",
+    "es": "¿Qué pensaste la primera vez que lo viste?",
+    "category": "Past events",
+    "difficulty": 2
+  },
+  {
+    "id": "g368",
+    "en": "They gave me the news over the phone.",
+    "es": "Me dieron la noticia por teléfono.",
+    "category": "Past events",
+    "difficulty": 2
+  },
+  {
+    "id": "g369",
+    "en": "I didn't find out until yesterday.",
+    "es": "No me enteré hasta ayer.",
+    "category": "Past events",
+    "difficulty": 2
+  },
+  {
+    "id": "g370",
+    "en": "I used to take that route every day.",
+    "es": "Antes tomaba esa ruta todos los días.",
+    "category": "Past events",
+    "difficulty": 2
+  },
+  {
+    "id": "g371",
+    "en": "By the time I called, it was too late.",
+    "es": "Para cuando llamé, ya era demasiado tarde.",
+    "category": "Past events",
+    "difficulty": 3
+  },
+  {
+    "id": "g372",
+    "en": "I thought I'd left my wallet in the car.",
+    "es": "Creí que había dejado la cartera en el carro.",
+    "category": "Past events",
+    "difficulty": 3
+  },
+  {
+    "id": "g373",
+    "en": "I wish I had taken more pictures.",
+    "es": "Ojalá hubiera tomado más fotos.",
+    "category": "Past events",
+    "difficulty": 3
+  },
+  {
+    "id": "g374",
+    "en": "If you hadn't told me, I never would've guessed.",
+    "es": "Si no me hubieras dicho, nunca lo habría adivinado.",
+    "category": "Past events",
+    "difficulty": 3
+  },
+  {
+    "id": "g375",
+    "en": "Looking back, I would've done the same thing.",
+    "es": "Ahora que lo pienso, habría hecho lo mismo.",
+    "category": "Past events",
+    "difficulty": 3
+  },
+  {
+    "id": "g376",
+    "en": "What are you doing tomorrow?",
+    "es": "¿Qué vas a hacer mañana?",
+    "category": "Future plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g377",
+    "en": "I'm going to call my sister tonight.",
+    "es": "Voy a llamar a mi hermana esta noche.",
+    "category": "Future plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g378",
+    "en": "Let's meet after lunch.",
+    "es": "Hay que vernos después de comer.",
+    "category": "Future plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g379",
+    "en": "I'll bring the snacks.",
+    "es": "Yo llevo las botanas.",
+    "category": "Future plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g380",
+    "en": "Are you coming with us on Saturday?",
+    "es": "¿Vienes con nosotros el sábado?",
+    "category": "Future plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g381",
+    "en": "I'll confirm tomorrow morning.",
+    "es": "Te confirmo mañana en la mañana.",
+    "category": "Future plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g382",
+    "en": "We haven't picked a date yet.",
+    "es": "Todavía no escogemos fecha.",
+    "category": "Future plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g383",
+    "en": "I'd like to learn to swim.",
+    "es": "Me gustaría aprender a nadar.",
+    "category": "Future plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g384",
+    "en": "I'm thinking of taking a class.",
+    "es": "Estoy pensando en tomar una clase.",
+    "category": "Future plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g385",
+    "en": "I'll book the tickets tonight.",
+    "es": "Voy a reservar los boletos esta noche.",
+    "category": "Future plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g386",
+    "en": "As soon as I know, I'll tell you.",
+    "es": "En cuanto sepa, te digo.",
+    "category": "Future plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g387",
+    "en": "We might leave a little earlier.",
+    "es": "Puede que salgamos un poco antes.",
+    "category": "Future plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g388",
+    "en": "Let's make a backup plan.",
+    "es": "Vamos a hacer un plan por si acaso.",
+    "category": "Future plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g389",
+    "en": "What if we go during the week?",
+    "es": "¿Y si vamos entre semana?",
+    "category": "Future plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g390",
+    "en": "If it rains, we'll stay home.",
+    "es": "Si llueve, nos quedamos en casa.",
+    "category": "Future plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g391",
+    "en": "I'm saving up to move.",
+    "es": "Estoy ahorrando para mudarme.",
+    "category": "Future plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g392",
+    "en": "Do you think you'll be free by six?",
+    "es": "¿Crees que te desocupes para las seis?",
+    "category": "Future plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g393",
+    "en": "Let me check my calendar first.",
+    "es": "Déjame revisar mi calendario primero.",
+    "category": "Future plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g394",
+    "en": "We'll figure out the details later.",
+    "es": "Luego vemos los detalles.",
+    "category": "Future plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g395",
+    "en": "I'd rather go when it's less crowded.",
+    "es": "Prefiero ir cuando haya menos gente.",
+    "category": "Future plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g396",
+    "en": "I hope we can make it before sunset.",
+    "es": "Ojalá alcancemos a llegar antes de que se meta el sol.",
+    "category": "Future plans",
+    "difficulty": 3
+  },
+  {
+    "id": "g397",
+    "en": "I want to sign up before spots fill up.",
+    "es": "Quiero inscribirme antes de que se llenen los lugares.",
+    "category": "Future plans",
+    "difficulty": 3
+  },
+  {
+    "id": "g398",
+    "en": "If I get the day off, I'll join you.",
+    "es": "Si me dan el día libre, voy con ustedes.",
+    "category": "Future plans",
+    "difficulty": 3
+  },
+  {
+    "id": "g399",
+    "en": "I was hoping we could go together.",
+    "es": "Esperaba que pudiéramos ir juntos.",
+    "category": "Future plans",
+    "difficulty": 3
+  },
+  {
+    "id": "g400",
+    "en": "By next summer, I want to have finished the course.",
+    "es": "Para el próximo verano, quiero haber terminado el curso.",
+    "category": "Future plans",
+    "difficulty": 3
+  },
+  {
+    "id": "g401",
+    "en": "It's my turn to wash the dishes.",
+    "es": "Me toca lavar los trastes.",
+    "category": "Household routines",
+    "difficulty": 1
+  },
+  {
+    "id": "g402",
+    "en": "Where do we keep the broom?",
+    "es": "¿Dónde guardamos la escoba?",
+    "category": "Household routines",
+    "difficulty": 1
+  },
+  {
+    "id": "g403",
+    "en": "I need to take out the trash.",
+    "es": "Tengo que sacar la basura.",
+    "category": "Household routines",
+    "difficulty": 1
+  },
+  {
+    "id": "g404",
+    "en": "The laundry is still wet.",
+    "es": "La ropa sigue mojada.",
+    "category": "Household routines",
+    "difficulty": 1
+  },
+  {
+    "id": "g405",
+    "en": "Can you water the plants?",
+    "es": "¿Puedes regar las plantas?",
+    "category": "Household routines",
+    "difficulty": 1
+  },
+  {
+    "id": "g406",
+    "en": "I changed the sheets yesterday.",
+    "es": "Ayer cambié las sábanas.",
+    "category": "Household routines",
+    "difficulty": 1
+  },
+  {
+    "id": "g407",
+    "en": "There's no hot water.",
+    "es": "No hay agua caliente.",
+    "category": "Household routines",
+    "difficulty": 1
+  },
+  {
+    "id": "g408",
+    "en": "The light in the hallway went out.",
+    "es": "Se fundió el foco del pasillo.",
+    "category": "Household routines",
+    "difficulty": 1
+  },
+  {
+    "id": "g409",
+    "en": "I hung the towels out to dry.",
+    "es": "Tendí las toallas para que se sequen.",
+    "category": "Household routines",
+    "difficulty": 1
+  },
+  {
+    "id": "g410",
+    "en": "Did you feed the cat?",
+    "es": "¿Le diste de comer al gato?",
+    "category": "Household routines",
+    "difficulty": 1
+  },
+  {
+    "id": "g411",
+    "en": "I left the spare key with the neighbor.",
+    "es": "Le dejé la llave de repuesto a la vecina.",
+    "category": "Household routines",
+    "difficulty": 2
+  },
+  {
+    "id": "g412",
+    "en": "The sink is leaking again.",
+    "es": "El lavabo está goteando otra vez.",
+    "category": "Household routines",
+    "difficulty": 2
+  },
+  {
+    "id": "g413",
+    "en": "I have to sweep under the bed.",
+    "es": "Tengo que barrer debajo de la cama.",
+    "category": "Household routines",
+    "difficulty": 2
+  },
+  {
+    "id": "g414",
+    "en": "We ran out of laundry detergent.",
+    "es": "Se nos acabó el jabón para lavar ropa.",
+    "category": "Household routines",
+    "difficulty": 2
+  },
+  {
+    "id": "g415",
+    "en": "Put the clean clothes in the drawer.",
+    "es": "Guarda la ropa limpia en el cajón.",
+    "category": "Household routines",
+    "difficulty": 2
+  },
+  {
+    "id": "g416",
+    "en": "I unplug the iron before I leave.",
+    "es": "Desconecto la plancha antes de salir.",
+    "category": "Household routines",
+    "difficulty": 2
+  },
+  {
+    "id": "g417",
+    "en": "The rent is due on the first.",
+    "es": "La renta se paga el primero del mes.",
+    "category": "Household routines",
+    "difficulty": 2
+  },
+  {
+    "id": "g418",
+    "en": "Do you mind if I put a shelf here?",
+    "es": "¿Te molesta si pongo una repisa aquí?",
+    "category": "Household routines",
+    "difficulty": 2
+  },
+  {
+    "id": "g419",
+    "en": "I opened the windows to air the room out.",
+    "es": "Abrí las ventanas para que se ventilara el cuarto.",
+    "category": "Household routines",
+    "difficulty": 2
+  },
+  {
+    "id": "g420",
+    "en": "We take turns buying groceries.",
+    "es": "Nos turnamos para comprar la despensa.",
+    "category": "Household routines",
+    "difficulty": 2
+  },
+  {
+    "id": "g421",
+    "en": "Can you check whether I left the stove on?",
+    "es": "¿Puedes revisar si dejé prendida la estufa?",
+    "category": "Household routines",
+    "difficulty": 3
+  },
+  {
+    "id": "g422",
+    "en": "As soon as the washer stops, take the clothes out.",
+    "es": "En cuanto pare la lavadora, saca la ropa.",
+    "category": "Household routines",
+    "difficulty": 3
+  },
+  {
+    "id": "g423",
+    "en": "I called the plumber because the drain was clogged.",
+    "es": "Llamé al plomero porque se tapó el desagüe.",
+    "category": "Household routines",
+    "difficulty": 3
+  },
+  {
+    "id": "g424",
+    "en": "If we split the chores, we'll finish sooner.",
+    "es": "Si nos repartimos los quehaceres, acabamos antes.",
+    "category": "Household routines",
+    "difficulty": 3
+  },
+  {
+    "id": "g425",
+    "en": "I'd love a place with enough space for a garden.",
+    "es": "Me encantaría un lugar con suficiente espacio para un jardín.",
+    "category": "Household routines",
+    "difficulty": 3
+  },
+  {
+    "id": "g426",
+    "en": "What time do you have?",
+    "es": "¿Qué hora tienes?",
+    "category": "Time and schedules",
+    "difficulty": 1
+  },
+  {
+    "id": "g427",
+    "en": "It's a quarter past five.",
+    "es": "Son las cinco y cuarto.",
+    "category": "Time and schedules",
+    "difficulty": 1
+  },
+  {
+    "id": "g428",
+    "en": "It's almost midnight.",
+    "es": "Ya casi es medianoche.",
+    "category": "Time and schedules",
+    "difficulty": 1
+  },
+  {
+    "id": "g429",
+    "en": "See you at half past eight.",
+    "es": "Nos vemos a las ocho y media.",
+    "category": "Time and schedules",
+    "difficulty": 1
+  },
+  {
+    "id": "g430",
+    "en": "Can we start fifteen minutes later?",
+    "es": "¿Podemos empezar quince minutos más tarde?",
+    "category": "Time and schedules",
+    "difficulty": 1
+  },
+  {
+    "id": "g431",
+    "en": "Is it today or tomorrow?",
+    "es": "¿Es hoy o mañana?",
+    "category": "Time and schedules",
+    "difficulty": 1
+  },
+  {
+    "id": "g432",
+    "en": "I'll be there in a little while.",
+    "es": "Llego en un rato.",
+    "category": "Time and schedules",
+    "difficulty": 1
+  },
+  {
+    "id": "g433",
+    "en": "What time does it end?",
+    "es": "¿A qué hora termina?",
+    "category": "Time and schedules",
+    "difficulty": 1
+  },
+  {
+    "id": "g434",
+    "en": "Is Tuesday good for you?",
+    "es": "¿Te viene bien el martes?",
+    "category": "Time and schedules",
+    "difficulty": 1
+  },
+  {
+    "id": "g435",
+    "en": "The appointment is at noon.",
+    "es": "La cita es al mediodía.",
+    "category": "Time and schedules",
+    "difficulty": 1
+  },
+  {
+    "id": "g436",
+    "en": "How much time do we have left?",
+    "es": "¿Cuánto tiempo nos queda?",
+    "category": "Time and schedules",
+    "difficulty": 2
+  },
+  {
+    "id": "g437",
+    "en": "My watch is five minutes fast.",
+    "es": "Mi reloj está adelantado cinco minutos.",
+    "category": "Time and schedules",
+    "difficulty": 2
+  },
+  {
+    "id": "g438",
+    "en": "It takes me about an hour to get ready.",
+    "es": "Tardo como una hora en arreglarme.",
+    "category": "Time and schedules",
+    "difficulty": 2
+  },
+  {
+    "id": "g439",
+    "en": "Let's move it up half an hour.",
+    "es": "Vamos a adelantarlo media hora.",
+    "category": "Time and schedules",
+    "difficulty": 2
+  },
+  {
+    "id": "g440",
+    "en": "Could we push it back until Friday?",
+    "es": "¿Podríamos pasarlo al viernes?",
+    "category": "Time and schedules",
+    "difficulty": 2
+  },
+  {
+    "id": "g441",
+    "en": "I have every other Wednesday off.",
+    "es": "Tengo libre un miércoles sí y otro no.",
+    "category": "Time and schedules",
+    "difficulty": 2
+  },
+  {
+    "id": "g442",
+    "en": "I haven't been there since March.",
+    "es": "No he ido desde marzo.",
+    "category": "Time and schedules",
+    "difficulty": 2
+  },
+  {
+    "id": "g443",
+    "en": "How long have you been waiting?",
+    "es": "¿Cuánto tiempo llevas esperando?",
+    "category": "Time and schedules",
+    "difficulty": 2
+  },
+  {
+    "id": "g444",
+    "en": "I thought it was the day after tomorrow.",
+    "es": "Pensé que era pasado mañana.",
+    "category": "Time and schedules",
+    "difficulty": 2
+  },
+  {
+    "id": "g445",
+    "en": "We only have fifteen minutes between appointments.",
+    "es": "Solo tenemos quince minutos entre citas.",
+    "category": "Time and schedules",
+    "difficulty": 2
+  },
+  {
+    "id": "g446",
+    "en": "Whenever you get a chance is fine.",
+    "es": "Cuando tengas oportunidad está bien.",
+    "category": "Time and schedules",
+    "difficulty": 3
+  },
+  {
+    "id": "g447",
+    "en": "I didn't notice how late it had gotten.",
+    "es": "No me di cuenta de lo tarde que se había hecho.",
+    "category": "Time and schedules",
+    "difficulty": 3
+  },
+  {
+    "id": "g448",
+    "en": "I'll set an alarm so I don't lose track of time.",
+    "es": "Voy a poner una alarma para que no se me pase la hora.",
+    "category": "Time and schedules",
+    "difficulty": 3
+  },
+  {
+    "id": "g449",
+    "en": "Could we choose a time that works for both of us?",
+    "es": "¿Podríamos escoger una hora que nos convenga a los dos?",
+    "category": "Time and schedules",
+    "difficulty": 3
+  },
+  {
+    "id": "g450",
+    "en": "I can come as long as we finish by nine.",
+    "es": "Puedo ir con tal de que terminemos a más tardar a las nueve.",
+    "category": "Time and schedules",
+    "difficulty": 3
+  },
+  {
+    "id": "g451",
+    "en": "That's twenty-five in total.",
+    "es": "Son veinticinco en total.",
+    "category": "Numbers and amounts",
+    "difficulty": 1
+  },
+  {
+    "id": "g452",
+    "en": "There are three of us.",
+    "es": "Somos tres.",
+    "category": "Numbers and amounts",
+    "difficulty": 1
+  },
+  {
+    "id": "g453",
+    "en": "I only have one left.",
+    "es": "Solo me queda uno.",
+    "category": "Numbers and amounts",
+    "difficulty": 1
+  },
+  {
+    "id": "g454",
+    "en": "I need half a kilo of apples.",
+    "es": "Necesito medio kilo de manzanas.",
+    "category": "Numbers and amounts",
+    "difficulty": 1
+  },
+  {
+    "id": "g455",
+    "en": "I'll give you the exact amount.",
+    "es": "Te doy la cantidad exacta.",
+    "category": "Numbers and amounts",
+    "difficulty": 1
+  },
+  {
+    "id": "g456",
+    "en": "It's on the fourth floor.",
+    "es": "Está en el cuarto piso.",
+    "category": "Numbers and amounts",
+    "difficulty": 1
+  },
+  {
+    "id": "g457",
+    "en": "Can you count them again?",
+    "es": "¿Los puedes contar otra vez?",
+    "category": "Numbers and amounts",
+    "difficulty": 1
+  },
+  {
+    "id": "g458",
+    "en": "Half is enough for me.",
+    "es": "Con la mitad me basta.",
+    "category": "Numbers and amounts",
+    "difficulty": 1
+  },
+  {
+    "id": "g459",
+    "en": "The second one is cheaper.",
+    "es": "El segundo es más barato.",
+    "category": "Numbers and amounts",
+    "difficulty": 1
+  },
+  {
+    "id": "g460",
+    "en": "How many slices are left?",
+    "es": "¿Cuántas rebanadas quedan?",
+    "category": "Numbers and amounts",
+    "difficulty": 1
+  },
+  {
+    "id": "g461",
+    "en": "Let's split it three ways.",
+    "es": "Vamos a dividirlo entre tres.",
+    "category": "Numbers and amounts",
+    "difficulty": 2
+  },
+  {
+    "id": "g462",
+    "en": "That's double what I paid.",
+    "es": "Es el doble de lo que pagué.",
+    "category": "Numbers and amounts",
+    "difficulty": 2
+  },
+  {
+    "id": "g463",
+    "en": "We need two more to make ten.",
+    "es": "Nos faltan dos para llegar a diez.",
+    "category": "Numbers and amounts",
+    "difficulty": 2
+  },
+  {
+    "id": "g464",
+    "en": "It costs about a hundred pesos.",
+    "es": "Cuesta unos cien pesos.",
+    "category": "Numbers and amounts",
+    "difficulty": 2
+  },
+  {
+    "id": "g465",
+    "en": "Only a third of the group came.",
+    "es": "Solo vino una tercera parte del grupo.",
+    "category": "Numbers and amounts",
+    "difficulty": 2
+  },
+  {
+    "id": "g466",
+    "en": "The total comes to thirty-two fifty.",
+    "es": "El total es de treinta y dos con cincuenta.",
+    "category": "Numbers and amounts",
+    "difficulty": 2
+  },
+  {
+    "id": "g467",
+    "en": "Is that price per person or per group?",
+    "es": "¿Ese precio es por persona o por grupo?",
+    "category": "Numbers and amounts",
+    "difficulty": 2
+  },
+  {
+    "id": "g468",
+    "en": "Can you read the digits one at a time?",
+    "es": "¿Puedes leer los números uno por uno?",
+    "category": "Numbers and amounts",
+    "difficulty": 2
+  },
+  {
+    "id": "g469",
+    "en": "What's the difference between the two prices?",
+    "es": "¿Cuál es la diferencia entre los dos precios?",
+    "category": "Numbers and amounts",
+    "difficulty": 2
+  },
+  {
+    "id": "g470",
+    "en": "It went up by almost fifteen percent.",
+    "es": "Subió casi un quince por ciento.",
+    "category": "Numbers and amounts",
+    "difficulty": 2
+  },
+  {
+    "id": "g471",
+    "en": "If we buy four, how much is each one?",
+    "es": "Si compramos cuatro, ¿en cuánto sale cada uno?",
+    "category": "Numbers and amounts",
+    "difficulty": 3
+  },
+  {
+    "id": "g472",
+    "en": "I estimated the cost without including tax.",
+    "es": "Calculé el costo sin incluir el impuesto.",
+    "category": "Numbers and amounts",
+    "difficulty": 3
+  },
+  {
+    "id": "g473",
+    "en": "We each put in a little under twenty dollars.",
+    "es": "Cada quien puso un poco menos de veinte dólares.",
+    "category": "Numbers and amounts",
+    "difficulty": 3
+  },
+  {
+    "id": "g474",
+    "en": "We can pay in three equal installments.",
+    "es": "Podemos pagar en tres pagos iguales.",
+    "category": "Numbers and amounts",
+    "difficulty": 3
+  },
+  {
+    "id": "g475",
+    "en": "If you round up, that comes to almost a thousand.",
+    "es": "Si redondeas hacia arriba, son casi mil.",
+    "category": "Numbers and amounts",
+    "difficulty": 3
+  },
+  {
+    "id": "g476",
+    "en": "Which way is the library?",
+    "es": "¿Por dónde queda la biblioteca?",
+    "category": "Finding your way",
+    "difficulty": 1
+  },
+  {
+    "id": "g477",
+    "en": "Turn left at the light.",
+    "es": "Da vuelta a la izquierda en el semáforo.",
+    "category": "Finding your way",
+    "difficulty": 1
+  },
+  {
+    "id": "g478",
+    "en": "Go straight for two blocks.",
+    "es": "Sigue derecho dos cuadras.",
+    "category": "Finding your way",
+    "difficulty": 1
+  },
+  {
+    "id": "g479",
+    "en": "It's across from the park.",
+    "es": "Está enfrente del parque.",
+    "category": "Finding your way",
+    "difficulty": 1
+  },
+  {
+    "id": "g480",
+    "en": "The entrance is around the back.",
+    "es": "La entrada está por atrás.",
+    "category": "Finding your way",
+    "difficulty": 1
+  },
+  {
+    "id": "g481",
+    "en": "Is it far from here on foot?",
+    "es": "¿Queda lejos de aquí caminando?",
+    "category": "Finding your way",
+    "difficulty": 1
+  },
+  {
+    "id": "g482",
+    "en": "Look for the building with the blue door.",
+    "es": "Busca el edificio de la puerta azul.",
+    "category": "Finding your way",
+    "difficulty": 1
+  },
+  {
+    "id": "g483",
+    "en": "We're on the wrong street.",
+    "es": "Estamos en la calle equivocada.",
+    "category": "Finding your way",
+    "difficulty": 1
+  },
+  {
+    "id": "g484",
+    "en": "Take the stairs up one floor.",
+    "es": "Sube un piso por las escaleras.",
+    "category": "Finding your way",
+    "difficulty": 1
+  },
+  {
+    "id": "g485",
+    "en": "I'm at the main entrance.",
+    "es": "Estoy en la entrada principal.",
+    "category": "Finding your way",
+    "difficulty": 1
+  },
+  {
+    "id": "g486",
+    "en": "Can you point it out on the map?",
+    "es": "¿Me lo señalas en el mapa?",
+    "category": "Finding your way",
+    "difficulty": 2
+  },
+  {
+    "id": "g487",
+    "en": "Cross at the next crosswalk.",
+    "es": "Cruza por el siguiente paso peatonal.",
+    "category": "Finding your way",
+    "difficulty": 2
+  },
+  {
+    "id": "g488",
+    "en": "Do I turn before or after the bridge?",
+    "es": "¿Doy vuelta antes o después del puente?",
+    "category": "Finding your way",
+    "difficulty": 2
+  },
+  {
+    "id": "g489",
+    "en": "The road splits after the tunnel.",
+    "es": "El camino se divide después del túnel.",
+    "category": "Finding your way",
+    "difficulty": 2
+  },
+  {
+    "id": "g490",
+    "en": "There's a shortcut through the plaza.",
+    "es": "Hay un atajo por la plaza.",
+    "category": "Finding your way",
+    "difficulty": 2
+  },
+  {
+    "id": "g491",
+    "en": "We passed it about a block ago.",
+    "es": "Ya lo pasamos hace como una cuadra.",
+    "category": "Finding your way",
+    "difficulty": 2
+  },
+  {
+    "id": "g492",
+    "en": "Stay on this side of the street.",
+    "es": "Quédate de este lado de la calle.",
+    "category": "Finding your way",
+    "difficulty": 2
+  },
+  {
+    "id": "g493",
+    "en": "The signs are pointing in opposite directions.",
+    "es": "Los letreros apuntan en direcciones opuestas.",
+    "category": "Finding your way",
+    "difficulty": 2
+  },
+  {
+    "id": "g494",
+    "en": "Take the exit just past the gas station.",
+    "es": "Toma la salida que está pasando la gasolinera.",
+    "category": "Finding your way",
+    "difficulty": 2
+  },
+  {
+    "id": "g495",
+    "en": "I know the neighborhood better in daylight.",
+    "es": "Me ubico mejor en esta colonia de día.",
+    "category": "Finding your way",
+    "difficulty": 2
+  },
+  {
+    "id": "g496",
+    "en": "When you see the mural, you've almost arrived.",
+    "es": "Cuando veas el mural, ya casi llegas.",
+    "category": "Finding your way",
+    "difficulty": 3
+  },
+  {
+    "id": "g497",
+    "en": "Give me a landmark so I can find you.",
+    "es": "Dame un punto de referencia para ubicarte.",
+    "category": "Finding your way",
+    "difficulty": 3
+  },
+  {
+    "id": "g498",
+    "en": "The path loops back to where we started.",
+    "es": "El sendero da la vuelta y regresa a donde empezamos.",
+    "category": "Finding your way",
+    "difficulty": 3
+  },
+  {
+    "id": "g499",
+    "en": "If you reach the school, you've gone too far.",
+    "es": "Si llegas a la escuela, ya te pasaste.",
+    "category": "Finding your way",
+    "difficulty": 3
+  },
+  {
+    "id": "g500",
+    "en": "I would've gotten lost without your directions.",
+    "es": "Sin tus indicaciones me habría perdido.",
+    "category": "Finding your way",
+    "difficulty": 3
+  }
+]

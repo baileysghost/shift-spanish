@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "r001",
+    "en": "Behind you!",
+    "es": "¡Atrás!",
+    "category": "Kitchen communication",
+    "difficulty": 1
+  },
+  {
+    "id": "r002",
+    "en": "Hot pan coming through!",
+    "es": "¡Voy con un sartén caliente!",
+    "category": "Kitchen communication",
+    "difficulty": 1
+  },
+  {
+    "id": "r003",
+    "en": "Is the rice ready?",
+    "es": "¿Ya está el arroz?",
+    "category": "Kitchen communication",
+    "difficulty": 1
+  },
+  {
+    "id": "r004",
+    "en": "We're out of chicken.",
+    "es": "Ya se acabó el pollo.",
+    "category": "Kitchen communication",
+    "difficulty": 1
+  },
+  {
+    "id": "r005",
+    "en": "Chop the onion, please.",
+    "es": "Pica la cebolla, por favor.",
+    "category": "Kitchen communication",
+    "difficulty": 1
+  },
+  {
+    "id": "r006",
+    "en": "I need a clean knife.",
+    "es": "Necesito un cuchillo limpio.",
+    "category": "Kitchen communication",
+    "difficulty": 1
+  },
+  {
+    "id": "r007",
+    "en": "Which sauce goes on this?",
+    "es": "¿Qué salsa lleva esto?",
+    "category": "Kitchen communication",
+    "difficulty": 1
+  },
+  {
+    "id": "r008",
+    "en": "Leave the dressing on the side.",
+    "es": "Deja el aderezo aparte.",
+    "category": "Kitchen communication",
+    "difficulty": 1
+  },
+  {
+    "id": "r009",
+    "en": "No cheese on this one.",
+    "es": "Este va sin queso.",
+    "category": "Kitchen communication",
+    "difficulty": 1
+  },
+  {
+    "id": "r010",
+    "en": "Turn down the heat a little.",
+    "es": "Bájale tantito al fuego.",
+    "category": "Kitchen communication",
+    "difficulty": 1
+  },
+  {
+    "id": "r011",
+    "en": "How much longer on that order?",
+    "es": "¿Cuánto le falta a esa orden?",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r012",
+    "en": "Start the steaks for table twelve.",
+    "es": "Empieza a preparar los cortes de la mesa doce.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r013",
+    "en": "Hold the main courses for now.",
+    "es": "Espérate tantito con los platos fuertes.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r014",
+    "en": "The appetizers can go out now.",
+    "es": "Ya pueden salir las entradas.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r015",
+    "en": "This ticket came in first.",
+    "es": "Esta comanda llegó primero.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r016",
+    "en": "Did the printer run out of paper?",
+    "es": "¿Se le acabó el papel a la impresora?",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r017",
+    "en": "I put the order in twice by mistake.",
+    "es": "Metí la orden dos veces por error.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r018",
+    "en": "Mark that ticket as takeout.",
+    "es": "Marca esa comanda para llevar.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r019",
+    "en": "Can you warm up the tortillas?",
+    "es": "¿Puedes calentar las tortillas?",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r020",
+    "en": "Taste the broth before adding salt.",
+    "es": "Prueba el caldo antes de echarle sal.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r021",
+    "en": "The fish goes skin side down.",
+    "es": "El pescado va con la piel hacia abajo.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r022",
+    "en": "Cut the sandwich in half.",
+    "es": "Parte el sándwich a la mitad.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r023",
+    "en": "Save me some of that cilantro.",
+    "es": "Guárdame un poco de ese cilantro.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r024",
+    "en": "This batch is for tomorrow.",
+    "es": "Esta tanda es para mañana.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r025",
+    "en": "Label the container with today's date.",
+    "es": "Ponle al recipiente la fecha de hoy.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r026",
+    "en": "Put the older containers up front.",
+    "es": "Pon los recipientes más viejos hasta adelante.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r027",
+    "en": "Keep the raw chicken separate.",
+    "es": "Mantén el pollo crudo aparte.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r028",
+    "en": "Use the green cutting board for vegetables.",
+    "es": "Usa la tabla verde para las verduras.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r029",
+    "en": "I need the steak medium rare.",
+    "es": "Necesito el corte a término medio rojo.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r030",
+    "en": "These fries still need a minute.",
+    "es": "A estas papas todavía les falta un minuto.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r031",
+    "en": "Can you plate the last two?",
+    "es": "¿Me ayudas a emplatar los últimos dos?",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r032",
+    "en": "The garnish goes on just before serving.",
+    "es": "La guarnición se pone justo antes de servir.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r033",
+    "en": "The soup is missing from this order.",
+    "es": "A esta orden le falta la sopa.",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r034",
+    "en": "Who called for an extra side of beans?",
+    "es": "¿Quién pidió una porción extra de frijoles?",
+    "category": "Kitchen communication",
+    "difficulty": 2
+  },
+  {
+    "id": "r035",
+    "en": "Let me know as soon as the salmon is ready.",
+    "es": "Avísame en cuanto esté listo el salmón.",
+    "category": "Kitchen communication",
+    "difficulty": 3
+  },
+  {
+    "id": "r036",
+    "en": "Start another batch before this one runs out.",
+    "es": "Prepara otra tanda antes de que se acabe esta.",
+    "category": "Kitchen communication",
+    "difficulty": 3
+  },
+  {
+    "id": "r037",
+    "en": "The guest sent it back because it's cold.",
+    "es": "El cliente lo regresó porque está frío.",
+    "category": "Kitchen communication",
+    "difficulty": 3
+  },
+  {
+    "id": "r038",
+    "en": "Can we send everything out at the same time?",
+    "es": "¿Podemos sacar todo al mismo tiempo?",
+    "category": "Kitchen communication",
+    "difficulty": 3
+  },
+  {
+    "id": "r039",
+    "en": "We need to remake it without butter.",
+    "es": "Hay que prepararlo de nuevo sin mantequilla.",
+    "category": "Kitchen communication",
+    "difficulty": 3
+  },
+  {
+    "id": "r040",
+    "en": "Check with the chef before substituting anything.",
+    "es": "Consulta con el chef antes de cambiar un ingrediente.",
+    "category": "Kitchen communication",
+    "difficulty": 3
+  },
+  {
+    "id": "r041",
+    "en": "Can you bus that table?",
+    "es": "¿Puedes levantar los platos de esa mesa?",
+    "category": "Servers and bussers",
+    "difficulty": 1
+  },
+  {
+    "id": "r042",
+    "en": "Take these plates to the kitchen.",
+    "es": "Lleva estos platos a la cocina.",
+    "category": "Servers and bussers",
+    "difficulty": 1
+  },
+  {
+    "id": "r043",
+    "en": "Bring a high chair, please.",
+    "es": "Trae una silla alta para bebé, por favor.",
+    "category": "Servers and bussers",
+    "difficulty": 1
+  },
+  {
+    "id": "r044",
+    "en": "Table six needs more water.",
+    "es": "La mesa seis necesita más agua.",
+    "category": "Servers and bussers",
+    "difficulty": 1
+  },
+  {
+    "id": "r045",
+    "en": "Can I take this plate?",
+    "es": "¿Me permite retirar este plato?",
+    "category": "Servers and bussers",
+    "difficulty": 1
+  },
+  {
+    "id": "r046",
+    "en": "I'll get the silverware.",
+    "es": "Yo traigo los cubiertos.",
+    "category": "Servers and bussers",
+    "difficulty": 1
+  },
+  {
+    "id": "r047",
+    "en": "We need four menus.",
+    "es": "Necesitamos cuatro menús.",
+    "category": "Servers and bussers",
+    "difficulty": 1
+  },
+  {
+    "id": "r048",
+    "en": "Which tables are mine?",
+    "es": "¿Qué mesas me tocan?",
+    "category": "Servers and bussers",
+    "difficulty": 1
+  },
+  {
+    "id": "r049",
+    "en": "This seat is taken.",
+    "es": "Este asiento está ocupado.",
+    "category": "Servers and bussers",
+    "difficulty": 1
+  },
+  {
+    "id": "r050",
+    "en": "I'll greet them.",
+    "es": "Yo les doy la bienvenida.",
+    "category": "Servers and bussers",
+    "difficulty": 1
+  },
+  {
+    "id": "r051",
+    "en": "Run this food to table twelve.",
+    "es": "Lleva estos platos a la mesa doce.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r052",
+    "en": "Can you cover my section?",
+    "es": "¿Me cubres la sección?",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r053",
+    "en": "The food runner is at the window.",
+    "es": "El que lleva los platos está en el pase.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r054",
+    "en": "Is anyone helping table eight?",
+    "es": "¿Alguien está atendiendo a la mesa ocho?",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r055",
+    "en": "I'll refill the water glasses.",
+    "es": "Yo vuelvo a llenar los vasos de agua.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r056",
+    "en": "Give them a minute to order.",
+    "es": "Dales un minuto para que pidan.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r057",
+    "en": "Clear the empty glasses first.",
+    "es": "Recoge primero los vasos vacíos.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r058",
+    "en": "They're still working on their appetizers.",
+    "es": "Todavía están comiendo las entradas.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r059",
+    "en": "Leave the bread on the table.",
+    "es": "Deja el pan en la mesa.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r060",
+    "en": "Do they need more napkins?",
+    "es": "¿Les hacen falta más servilletas?",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r061",
+    "en": "Set two more places outside.",
+    "es": "Pon otros dos lugares afuera.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r062",
+    "en": "Wipe down the chairs too.",
+    "es": "Pásales un trapo también a las sillas.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r063",
+    "en": "Bring a bus tub for the dishes.",
+    "es": "Trae una tina para los platos sucios.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r064",
+    "en": "Separate the silverware from the trash.",
+    "es": "Separa los cubiertos de la basura.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r065",
+    "en": "Put a clean tablecloth on that table.",
+    "es": "Ponle un mantel limpio a esa mesa.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r066",
+    "en": "Check under the booth for lost items.",
+    "es": "Revisa si dejaron algo debajo de la banca.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r067",
+    "en": "Let the host know it's ready.",
+    "es": "Avísale a quien recibe a los clientes que ya está lista.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r068",
+    "en": "Can we push these two tables together?",
+    "es": "¿Podemos juntar estas dos mesas?",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r069",
+    "en": "Leave room for the wheelchair.",
+    "es": "Deja espacio para la silla de ruedas.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r070",
+    "en": "The party of six just sat down.",
+    "es": "El grupo de seis se acaba de sentar.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r071",
+    "en": "Seat one ordered the chicken.",
+    "es": "La persona del asiento uno pidió el pollo.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r072",
+    "en": "Who had the shrimp tacos?",
+    "es": "¿Quién pidió los tacos de camarón?",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r073",
+    "en": "Don't reach over the guest.",
+    "es": "No pases el brazo por encima del cliente.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r074",
+    "en": "The patio needs another server.",
+    "es": "Hace falta otro mesero en el patio.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r075",
+    "en": "I already checked on that table.",
+    "es": "Ya pasé a ver si les faltaba algo en esa mesa.",
+    "category": "Servers and bussers",
+    "difficulty": 2
+  },
+  {
+    "id": "r076",
+    "en": "They asked to switch to a quieter table.",
+    "es": "Pidieron que los cambiáramos a una mesa más tranquila.",
+    "category": "Servers and bussers",
+    "difficulty": 3
+  },
+  {
+    "id": "r077",
+    "en": "Can you close out that table?",
+    "es": "¿Puedes cobrarle a esa mesa?",
+    "category": "Servers and bussers",
+    "difficulty": 3
+  },
+  {
+    "id": "r078",
+    "en": "Check whether they want dessert before you clear everything.",
+    "es": "Antes de recoger todo, pregúntales si quieren postre.",
+    "category": "Servers and bussers",
+    "difficulty": 3
+  },
+  {
+    "id": "r079",
+    "en": "I can take the drinks if you take the plates.",
+    "es": "Yo llevo las bebidas si tú llevas los platos.",
+    "category": "Servers and bussers",
+    "difficulty": 3
+  },
+  {
+    "id": "r080",
+    "en": "The family by the window is waiting for their check.",
+    "es": "La familia que está junto a la ventana está esperando la cuenta.",
+    "category": "Servers and bussers",
+    "difficulty": 3
+  },
+  {
+    "id": "r081",
+    "en": "With ice or without ice?",
+    "es": "¿Con hielo o sin hielo?",
+    "category": "Bartending",
+    "difficulty": 1
+  },
+  {
+    "id": "r082",
+    "en": "What beer do you have on tap?",
+    "es": "¿Qué cerveza tienen de barril?",
+    "category": "Bartending",
+    "difficulty": 1
+  },
+  {
+    "id": "r083",
+    "en": "A glass of red wine, please.",
+    "es": "Una copa de vino tinto, por favor.",
+    "category": "Bartending",
+    "difficulty": 1
+  },
+  {
+    "id": "r084",
+    "en": "This one is alcohol-free.",
+    "es": "Este no lleva alcohol.",
+    "category": "Bartending",
+    "difficulty": 1
+  },
+  {
+    "id": "r085",
+    "en": "We're out of mint.",
+    "es": "Ya no tenemos hierbabuena.",
+    "category": "Bartending",
+    "difficulty": 1
+  },
+  {
+    "id": "r086",
+    "en": "I need a bottle opener.",
+    "es": "Necesito un destapador.",
+    "category": "Bartending",
+    "difficulty": 1
+  },
+  {
+    "id": "r087",
+    "en": "Put a lime wedge on the rim.",
+    "es": "Ponle un gajo de limón al borde.",
+    "category": "Bartending",
+    "difficulty": 1
+  },
+  {
+    "id": "r088",
+    "en": "Would you like salt on the rim?",
+    "es": "¿Le pongo sal al borde?",
+    "category": "Bartending",
+    "difficulty": 2
+  },
+  {
+    "id": "r089",
+    "en": "Do you want it blended or on the rocks?",
+    "es": "¿La quiere licuada o en las rocas?",
+    "category": "Bartending",
+    "difficulty": 2
+  },
+  {
+    "id": "r090",
+    "en": "Chill the glasses before service.",
+    "es": "Enfría las copas antes del servicio.",
+    "category": "Bartending",
+    "difficulty": 2
+  },
+  {
+    "id": "r091",
+    "en": "Where's the cocktail shaker?",
+    "es": "¿Dónde está la coctelera?",
+    "category": "Bartending",
+    "difficulty": 2
+  },
+  {
+    "id": "r092",
+    "en": "Strain it into a clean glass.",
+    "es": "Cuélalo en un vaso limpio.",
+    "category": "Bartending",
+    "difficulty": 2
+  },
+  {
+    "id": "r093",
+    "en": "Could you bring another bag of ice?",
+    "es": "¿Podrías traer otra bolsa de hielo?",
+    "category": "Bartending",
+    "difficulty": 2
+  },
+  {
+    "id": "r094",
+    "en": "Use the scoop for the ice.",
+    "es": "Usa la pala para el hielo.",
+    "category": "Bartending",
+    "difficulty": 2
+  },
+  {
+    "id": "r095",
+    "en": "We need to change the keg.",
+    "es": "Hay que cambiar el barril.",
+    "category": "Bartending",
+    "difficulty": 2
+  },
+  {
+    "id": "r096",
+    "en": "That tap is pouring mostly foam.",
+    "es": "De esa llave está saliendo pura espuma.",
+    "category": "Bartending",
+    "difficulty": 2
+  },
+  {
+    "id": "r097",
+    "en": "The drinks for the patio are ready.",
+    "es": "Ya están las bebidas del patio.",
+    "category": "Bartending",
+    "difficulty": 2
+  },
+  {
+    "id": "r098",
+    "en": "Do you want to keep your tab open?",
+    "es": "¿Quiere dejar abierta su cuenta?",
+    "category": "Bartending",
+    "difficulty": 2
+  },
+  {
+    "id": "r099",
+    "en": "I'd like to close my tab.",
+    "es": "Quisiera cerrar mi cuenta.",
+    "category": "Bartending",
+    "difficulty": 2
+  },
+  {
+    "id": "r100",
+    "en": "May I see your ID?",
+    "es": "¿Me permite ver su identificación?",
+    "category": "Bartending",
+    "difficulty": 2
+  },
+  {
+    "id": "r101",
+    "en": "We have sparkling water too.",
+    "es": "También tenemos agua mineral con gas.",
+    "category": "Bartending",
+    "difficulty": 2
+  },
+  {
+    "id": "r102",
+    "en": "Two separate checks at the bar.",
+    "es": "Son dos cuentas separadas en la barra.",
+    "category": "Bartending",
+    "difficulty": 2
+  },
+  {
+    "id": "r103",
+    "en": "Which tequila would you recommend for sipping?",
+    "es": "¿Qué tequila recomendaría para tomar solo?",
+    "category": "Bartending",
+    "difficulty": 3
+  },
+  {
+    "id": "r104",
+    "en": "The guest would like something fruity without much sugar.",
+    "es": "El cliente quiere algo de fruta que no lleve mucha azúcar.",
+    "category": "Bartending",
+    "difficulty": 3
+  },
+  {
+    "id": "r105",
+    "en": "Tell the manager before serving another round.",
+    "es": "Avísale al gerente antes de servir otra ronda.",
+    "category": "Bartending",
+    "difficulty": 3
+  },
+  {
+    "id": "r106",
+    "en": "For here or to go?",
+    "es": "¿Para aquí o para llevar?",
+    "category": "Customers and orders",
+    "difficulty": 1
+  },
+  {
+    "id": "r107",
+    "en": "A table for how many?",
+    "es": "¿Mesa para cuántas personas?",
+    "category": "Customers and orders",
+    "difficulty": 1
+  },
+  {
+    "id": "r108",
+    "en": "Do you have a reservation?",
+    "es": "¿Tiene reservación?",
+    "category": "Customers and orders",
+    "difficulty": 1
+  },
+  {
+    "id": "r109",
+    "en": "Are you ready to order?",
+    "es": "¿Ya saben qué van a pedir?",
+    "category": "Customers and orders",
+    "difficulty": 1
+  },
+  {
+    "id": "r110",
+    "en": "What would you like to drink?",
+    "es": "¿Qué le gustaría tomar?",
+    "category": "Customers and orders",
+    "difficulty": 1
+  },
+  {
+    "id": "r111",
+    "en": "How spicy is the salsa?",
+    "es": "¿Qué tan picante está la salsa?",
+    "category": "Customers and orders",
+    "difficulty": 1
+  },
+  {
+    "id": "r112",
+    "en": "I'll have the chicken soup.",
+    "es": "Voy a pedir la sopa de pollo.",
+    "category": "Customers and orders",
+    "difficulty": 1
+  },
+  {
+    "id": "r113",
+    "en": "Could I get a box to go?",
+    "es": "¿Me da una caja para llevar?",
+    "category": "Customers and orders",
+    "difficulty": 1
+  },
+  {
+    "id": "r114",
+    "en": "Would you like anything else?",
+    "es": "¿Se le ofrece algo más?",
+    "category": "Customers and orders",
+    "difficulty": 1
+  },
+  {
+    "id": "r115",
+    "en": "The check, please.",
+    "es": "La cuenta, por favor.",
+    "category": "Customers and orders",
+    "difficulty": 1
+  },
+  {
+    "id": "r116",
+    "en": "How would you like your steak cooked?",
+    "es": "¿En qué término quiere su carne?",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r117",
+    "en": "Would you like soup or salad with that?",
+    "es": "¿Lo quiere con sopa o con ensalada?",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r118",
+    "en": "Can I substitute vegetables for the fries?",
+    "es": "¿Me puede cambiar las papas por verduras?",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r119",
+    "en": "Does this dish contain dairy?",
+    "es": "¿Este platillo lleva lácteos?",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r120",
+    "en": "I'll check with the kitchen about the ingredients.",
+    "es": "Voy a preguntar en la cocina por los ingredientes.",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r121",
+    "en": "Could you put the sauce on the side?",
+    "es": "¿Me puede poner la salsa aparte?",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r122",
+    "en": "Is the tip already included?",
+    "es": "¿La propina ya está incluida?",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r123",
+    "en": "Do you take contactless payments?",
+    "es": "¿Aceptan pagos sin contacto?",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r124",
+    "en": "Would you like a printed receipt?",
+    "es": "¿Quiere su recibo impreso?",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r125",
+    "en": "Please insert your card.",
+    "es": "Inserte su tarjeta, por favor.",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r126",
+    "en": "The card reader didn't go through.",
+    "es": "La terminal no procesó el pago.",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r127",
+    "en": "I'll bring your change right back.",
+    "es": "Enseguida le traigo su cambio.",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r128",
+    "en": "Can we split the check three ways?",
+    "es": "¿Podemos dividir la cuenta entre tres?",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r129",
+    "en": "We'd like to pay separately.",
+    "es": "Queremos pagar por separado.",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r130",
+    "en": "Could I have another fork?",
+    "es": "¿Me trae otro tenedor?",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r131",
+    "en": "Is there a children's menu?",
+    "es": "¿Tienen menú para niños?",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r132",
+    "en": "Today's special is grilled fish.",
+    "es": "El especial de hoy es pescado a la parrilla.",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r133",
+    "en": "This plate is hot; please be careful.",
+    "es": "Este plato está caliente. Tenga cuidado, por favor.",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r134",
+    "en": "Your takeout order is ready.",
+    "es": "Su pedido para llevar ya está listo.",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r135",
+    "en": "What name is the order under?",
+    "es": "¿A nombre de quién está el pedido?",
+    "category": "Customers and orders",
+    "difficulty": 2
+  },
+  {
+    "id": "r136",
+    "en": "Thank you for waiting; I'm checking on your food.",
+    "es": "Gracias por esperar. Voy a ver cómo va su comida.",
+    "category": "Customers and orders",
+    "difficulty": 3
+  },
+  {
+    "id": "r137",
+    "en": "I'm sorry, I brought you the wrong dish.",
+    "es": "Disculpe, le traje un platillo equivocado.",
+    "category": "Customers and orders",
+    "difficulty": 3
+  },
+  {
+    "id": "r138",
+    "en": "Would you like me to bring the manager over?",
+    "es": "¿Quiere que llame al gerente?",
+    "category": "Customers and orders",
+    "difficulty": 3
+  },
+  {
+    "id": "r139",
+    "en": "We can leave out the cheese, if you prefer.",
+    "es": "Si prefiere, se lo podemos preparar sin queso.",
+    "category": "Customers and orders",
+    "difficulty": 3
+  },
+  {
+    "id": "r140",
+    "en": "I can check whether we have a table outside.",
+    "es": "Puedo revisar si tenemos una mesa afuera.",
+    "category": "Customers and orders",
+    "difficulty": 3
+  },
+  {
+    "id": "r141",
+    "en": "Sweep under the tables.",
+    "es": "Barre debajo de las mesas.",
+    "category": "Cleaning and closing",
+    "difficulty": 1
+  },
+  {
+    "id": "r142",
+    "en": "Take out the trash.",
+    "es": "Saca la basura.",
+    "category": "Cleaning and closing",
+    "difficulty": 1
+  },
+  {
+    "id": "r143",
+    "en": "Where's the mop?",
+    "es": "¿Dónde está el trapeador?",
+    "category": "Cleaning and closing",
+    "difficulty": 1
+  },
+  {
+    "id": "r144",
+    "en": "The soap dispenser is empty.",
+    "es": "El dispensador de jabón está vacío.",
+    "category": "Cleaning and closing",
+    "difficulty": 1
+  },
+  {
+    "id": "r145",
+    "en": "Put away the clean dishes.",
+    "es": "Guarda los platos limpios.",
+    "category": "Cleaning and closing",
+    "difficulty": 1
+  },
+  {
+    "id": "r146",
+    "en": "Turn off the lights.",
+    "es": "Apaga las luces.",
+    "category": "Cleaning and closing",
+    "difficulty": 1
+  },
+  {
+    "id": "r147",
+    "en": "Put a new liner in this bin.",
+    "es": "Ponle una bolsa nueva a este bote.",
+    "category": "Cleaning and closing",
+    "difficulty": 2
+  },
+  {
+    "id": "r148",
+    "en": "Take the boxes to recycling.",
+    "es": "Lleva las cajas al reciclaje.",
+    "category": "Cleaning and closing",
+    "difficulty": 2
+  },
+  {
+    "id": "r149",
+    "en": "Flatten the cardboard before stacking it.",
+    "es": "Aplasta el cartón antes de apilarlo.",
+    "category": "Cleaning and closing",
+    "difficulty": 2
+  },
+  {
+    "id": "r150",
+    "en": "Wring out the mop first.",
+    "es": "Exprime primero el trapeador.",
+    "category": "Cleaning and closing",
+    "difficulty": 2
+  },
+  {
+    "id": "r151",
+    "en": "Please put out the wet floor sign.",
+    "es": "Pon el letrero de piso mojado, por favor.",
+    "category": "Cleaning and closing",
+    "difficulty": 2
+  },
+  {
+    "id": "r152",
+    "en": "Restock the bathroom with paper towels.",
+    "es": "Pon más toallas de papel en el baño.",
+    "category": "Cleaning and closing",
+    "difficulty": 2
+  },
+  {
+    "id": "r153",
+    "en": "Use a fresh cloth for this surface.",
+    "es": "Usa un trapo limpio para esta superficie.",
+    "category": "Cleaning and closing",
+    "difficulty": 2
+  },
+  {
+    "id": "r154",
+    "en": "The sanitizer bucket needs changing.",
+    "es": "Hay que cambiar la solución desinfectante de la cubeta.",
+    "category": "Cleaning and closing",
+    "difficulty": 2
+  },
+  {
+    "id": "r155",
+    "en": "Run these glasses through the dishwasher.",
+    "es": "Pasa estos vasos por el lavavajillas.",
+    "category": "Cleaning and closing",
+    "difficulty": 2
+  },
+  {
+    "id": "r156",
+    "en": "Leave the trays to air-dry.",
+    "es": "Deja que las charolas se sequen al aire.",
+    "category": "Cleaning and closing",
+    "difficulty": 2
+  },
+  {
+    "id": "r157",
+    "en": "Empty the coffee grounds.",
+    "es": "Tira el café molido que ya se usó.",
+    "category": "Cleaning and closing",
+    "difficulty": 2
+  },
+  {
+    "id": "r158",
+    "en": "Count the cash in the drawer.",
+    "es": "Cuenta el efectivo de la caja.",
+    "category": "Cleaning and closing",
+    "difficulty": 2
+  },
+  {
+    "id": "r159",
+    "en": "Who has the keys to the front door?",
+    "es": "¿Quién tiene las llaves de la entrada?",
+    "category": "Cleaning and closing",
+    "difficulty": 2
+  },
+  {
+    "id": "r160",
+    "en": "Check that the back door is locked.",
+    "es": "Revisa que la puerta de atrás esté cerrada con llave.",
+    "category": "Cleaning and closing",
+    "difficulty": 2
+  },
+  {
+    "id": "r161",
+    "en": "Leave a note for the opening crew.",
+    "es": "Déjale una nota al equipo que abre.",
+    "category": "Cleaning and closing",
+    "difficulty": 2
+  },
+  {
+    "id": "r162",
+    "en": "Did anyone clock out already?",
+    "es": "¿Alguien ya registró su salida?",
+    "category": "Cleaning and closing",
+    "difficulty": 2
+  },
+  {
+    "id": "r163",
+    "en": "Let's go through the closing checklist.",
+    "es": "Vamos a repasar la lista de cierre.",
+    "category": "Cleaning and closing",
+    "difficulty": 3
+  },
+  {
+    "id": "r164",
+    "en": "Let me know when you're done with the restrooms.",
+    "es": "Avísame cuando termines con los baños.",
+    "category": "Cleaning and closing",
+    "difficulty": 3
+  },
+  {
+    "id": "r165",
+    "en": "Before we leave, check that the refrigerator door is shut.",
+    "es": "Antes de irnos, revisa que la puerta del refrigerador esté bien cerrada.",
+    "category": "Cleaning and closing",
+    "difficulty": 3
+  },
+  {
+    "id": "r166",
+    "en": "The restrooms are down the hall.",
+    "es": "Los baños están al fondo del pasillo.",
+    "category": "Directions and locations",
+    "difficulty": 1
+  },
+  {
+    "id": "r167",
+    "en": "Turn left at the bar.",
+    "es": "Dé vuelta a la izquierda en la barra.",
+    "category": "Directions and locations",
+    "difficulty": 1
+  },
+  {
+    "id": "r168",
+    "en": "The exit is to your right.",
+    "es": "La salida está a su derecha.",
+    "category": "Directions and locations",
+    "difficulty": 1
+  },
+  {
+    "id": "r169",
+    "en": "It's next to the register.",
+    "es": "Está junto a la caja.",
+    "category": "Directions and locations",
+    "difficulty": 1
+  },
+  {
+    "id": "r170",
+    "en": "Look on the bottom shelf.",
+    "es": "Busca en el estante de abajo.",
+    "category": "Directions and locations",
+    "difficulty": 1
+  },
+  {
+    "id": "r171",
+    "en": "It's under the sink.",
+    "es": "Está debajo del fregadero.",
+    "category": "Directions and locations",
+    "difficulty": 1
+  },
+  {
+    "id": "r172",
+    "en": "The freezer is in the back.",
+    "es": "El congelador está atrás.",
+    "category": "Directions and locations",
+    "difficulty": 1
+  },
+  {
+    "id": "r173",
+    "en": "Leave it by the door.",
+    "es": "Déjalo junto a la puerta.",
+    "category": "Directions and locations",
+    "difficulty": 1
+  },
+  {
+    "id": "r174",
+    "en": "Where do we keep the spare aprons?",
+    "es": "¿Dónde guardamos los mandiles de repuesto?",
+    "category": "Directions and locations",
+    "difficulty": 2
+  },
+  {
+    "id": "r175",
+    "en": "The trays are above the microwave.",
+    "es": "Las charolas están arriba del microondas.",
+    "category": "Directions and locations",
+    "difficulty": 2
+  },
+  {
+    "id": "r176",
+    "en": "The sugar is behind the coffee.",
+    "es": "El azúcar está detrás del café.",
+    "category": "Directions and locations",
+    "difficulty": 2
+  },
+  {
+    "id": "r177",
+    "en": "The paper towels are across from the office.",
+    "es": "Las toallas de papel están enfrente de la oficina.",
+    "category": "Directions and locations",
+    "difficulty": 2
+  },
+  {
+    "id": "r178",
+    "en": "Go past the host stand.",
+    "es": "Pase de largo el puesto de recepción.",
+    "category": "Directions and locations",
+    "difficulty": 2
+  },
+  {
+    "id": "r179",
+    "en": "The loading area is around the corner.",
+    "es": "La zona de carga está a la vuelta.",
+    "category": "Directions and locations",
+    "difficulty": 2
+  },
+  {
+    "id": "r180",
+    "en": "Use the employee entrance.",
+    "es": "Usa la entrada de empleados.",
+    "category": "Directions and locations",
+    "difficulty": 2
+  },
+  {
+    "id": "r181",
+    "en": "Walk straight through the courtyard.",
+    "es": "Cruce el patio en línea recta.",
+    "category": "Directions and locations",
+    "difficulty": 2
+  },
+  {
+    "id": "r182",
+    "en": "The booth is against the wall.",
+    "es": "La mesa con bancas está pegada a la pared.",
+    "category": "Directions and locations",
+    "difficulty": 2
+  },
+  {
+    "id": "r183",
+    "en": "You'll find the lids in the second drawer.",
+    "es": "Las tapas están en el segundo cajón.",
+    "category": "Directions and locations",
+    "difficulty": 2
+  },
+  {
+    "id": "r184",
+    "en": "The walk-in is at the end of the prep area.",
+    "es": "La cámara fría está al fondo del área de preparación.",
+    "category": "Directions and locations",
+    "difficulty": 2
+  },
+  {
+    "id": "r185",
+    "en": "Don't block the aisle with the cart.",
+    "es": "No tapes el pasillo con el carrito.",
+    "category": "Directions and locations",
+    "difficulty": 2
+  },
+  {
+    "id": "r186",
+    "en": "Could you show me where the ice machine is?",
+    "es": "¿Me enseñas dónde está la máquina de hielo?",
+    "category": "Directions and locations",
+    "difficulty": 2
+  },
+  {
+    "id": "r187",
+    "en": "The pickup shelf is on your left as you come in.",
+    "es": "El estante para recoger pedidos queda a la izquierda al entrar.",
+    "category": "Directions and locations",
+    "difficulty": 2
+  },
+  {
+    "id": "r188",
+    "en": "We're meeting by the time clock.",
+    "es": "Nos vemos junto al reloj checador.",
+    "category": "Directions and locations",
+    "difficulty": 2
+  },
+  {
+    "id": "r189",
+    "en": "The supplies are in the closet between the two restrooms.",
+    "es": "Los suministros están en el clóset que queda entre los dos baños.",
+    "category": "Directions and locations",
+    "difficulty": 3
+  },
+  {
+    "id": "r190",
+    "en": "If the front gate is closed, go around back.",
+    "es": "Si la reja de enfrente está cerrada, dale la vuelta por atrás.",
+    "category": "Directions and locations",
+    "difficulty": 3
+  },
+  {
+    "id": "r191",
+    "en": "I need a dozen eggs.",
+    "es": "Necesito una docena de huevos.",
+    "category": "Numbers and quantities",
+    "difficulty": 1
+  },
+  {
+    "id": "r192",
+    "en": "Just half a cup.",
+    "es": "Solo media taza.",
+    "category": "Numbers and quantities",
+    "difficulty": 1
+  },
+  {
+    "id": "r193",
+    "en": "Add a pinch of salt.",
+    "es": "Échale una pizca de sal.",
+    "category": "Numbers and quantities",
+    "difficulty": 1
+  },
+  {
+    "id": "r194",
+    "en": "Three orders to go.",
+    "es": "Tres órdenes para llevar.",
+    "category": "Numbers and quantities",
+    "difficulty": 1
+  },
+  {
+    "id": "r195",
+    "en": "One glass per person.",
+    "es": "Un vaso por persona.",
+    "category": "Numbers and quantities",
+    "difficulty": 1
+  },
+  {
+    "id": "r196",
+    "en": "There are eight of us.",
+    "es": "Somos ocho.",
+    "category": "Numbers and quantities",
+    "difficulty": 1
+  },
+  {
+    "id": "r197",
+    "en": "We have two left.",
+    "es": "Nos quedan dos.",
+    "category": "Numbers and quantities",
+    "difficulty": 1
+  },
+  {
+    "id": "r198",
+    "en": "I'll take a quarter kilo.",
+    "es": "Me llevo un cuarto de kilo.",
+    "category": "Numbers and quantities",
+    "difficulty": 1
+  },
+  {
+    "id": "r199",
+    "en": "Cut it into six equal pieces.",
+    "es": "Córtalo en seis partes iguales.",
+    "category": "Numbers and quantities",
+    "difficulty": 2
+  },
+  {
+    "id": "r200",
+    "en": "Give me a handful of cilantro.",
+    "es": "Dame un puñito de cilantro.",
+    "category": "Numbers and quantities",
+    "difficulty": 2
+  },
+  {
+    "id": "r201",
+    "en": "It's one tablespoon, not one teaspoon.",
+    "es": "Es una cucharada, no una cucharadita.",
+    "category": "Numbers and quantities",
+    "difficulty": 2
+  },
+  {
+    "id": "r202",
+    "en": "Fill the pitcher three quarters full.",
+    "es": "Llena la jarra hasta tres cuartos de su capacidad.",
+    "category": "Numbers and quantities",
+    "difficulty": 2
+  },
+  {
+    "id": "r203",
+    "en": "I counted fifteen clean plates.",
+    "es": "Conté quince platos limpios.",
+    "category": "Numbers and quantities",
+    "difficulty": 2
+  },
+  {
+    "id": "r204",
+    "en": "We're short four sets of silverware.",
+    "es": "Nos faltan cuatro juegos de cubiertos.",
+    "category": "Numbers and quantities",
+    "difficulty": 2
+  },
+  {
+    "id": "r205",
+    "en": "Order two cases of sparkling water.",
+    "es": "Pide dos cajas de agua mineral.",
+    "category": "Numbers and quantities",
+    "difficulty": 2
+  },
+  {
+    "id": "r206",
+    "en": "We need enough for thirty people.",
+    "es": "Necesitamos suficiente para treinta personas.",
+    "category": "Numbers and quantities",
+    "difficulty": 2
+  },
+  {
+    "id": "r207",
+    "en": "That's twenty-eight dollars and fifty cents.",
+    "es": "Son veintiocho dólares con cincuenta centavos.",
+    "category": "Numbers and quantities",
+    "difficulty": 2
+  },
+  {
+    "id": "r208",
+    "en": "The wait is about forty-five minutes.",
+    "es": "La espera es de unos cuarenta y cinco minutos.",
+    "category": "Numbers and quantities",
+    "difficulty": 2
+  },
+  {
+    "id": "r209",
+    "en": "The reservation is for seven thirty.",
+    "es": "La reservación es para las siete y media.",
+    "category": "Numbers and quantities",
+    "difficulty": 2
+  },
+  {
+    "id": "r210",
+    "en": "How many portions does one tray make?",
+    "es": "¿Para cuántas porciones alcanza una charola?",
+    "category": "Numbers and quantities",
+    "difficulty": 2
+  },
+  {
+    "id": "r211",
+    "en": "Add twice as much water as rice.",
+    "es": "Pon el doble de agua que de arroz.",
+    "category": "Numbers and quantities",
+    "difficulty": 2
+  },
+  {
+    "id": "r212",
+    "en": "Each box contains twenty-four bottles.",
+    "es": "Cada caja trae veinticuatro botellas.",
+    "category": "Numbers and quantities",
+    "difficulty": 2
+  },
+  {
+    "id": "r213",
+    "en": "Table one hundred and two ordered four coffees.",
+    "es": "La mesa ciento dos pidió cuatro cafés.",
+    "category": "Numbers and quantities",
+    "difficulty": 2
+  },
+  {
+    "id": "r214",
+    "en": "If we split it evenly, it's eighteen dollars each.",
+    "es": "Si lo dividimos en partes iguales, nos toca a dieciocho dólares.",
+    "category": "Numbers and quantities",
+    "difficulty": 3
+  },
+  {
+    "id": "r215",
+    "en": "Leave enough room for another half gallon.",
+    "es": "Deja espacio suficiente para otro medio galón.",
+    "category": "Numbers and quantities",
+    "difficulty": 3
+  },
+  {
+    "id": "r216",
+    "en": "Watch out!",
+    "es": "¡Aguas!",
+    "category": "Workplace slang",
+    "difficulty": 1
+  },
+  {
+    "id": "r217",
+    "en": "Go for it!",
+    "es": "¡Dale!",
+    "category": "Workplace slang",
+    "difficulty": 1
+  },
+  {
+    "id": "r218",
+    "en": "I'll be right there.",
+    "es": "¡Ahorita voy!",
+    "category": "Workplace slang",
+    "difficulty": 1
+  },
+  {
+    "id": "r219",
+    "en": "I'm on it.",
+    "es": "¡Ya voy con eso!",
+    "category": "Workplace slang",
+    "difficulty": 1
+  },
+  {
+    "id": "r220",
+    "en": "No problem.",
+    "es": "No hay bronca.",
+    "category": "Workplace slang",
+    "difficulty": 1
+  },
+  {
+    "id": "r221",
+    "en": "Thanks a lot for the help.",
+    "es": "Mil gracias por el paro.",
+    "category": "Workplace slang",
+    "difficulty": 1
+  },
+  {
+    "id": "r222",
+    "en": "Nice job!",
+    "es": "¡Te quedó chido!",
+    "category": "Workplace slang",
+    "difficulty": 1
+  },
+  {
+    "id": "r223",
+    "en": "We're getting slammed right now.",
+    "es": "Ahorita nos está cayendo un montón de gente.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r224",
+    "en": "I'm in the weeds.",
+    "es": "Ya me rebasó la chamba.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r225",
+    "en": "Can you give me a hand real quick?",
+    "es": "¿Me echas la mano rapidito?",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r226",
+    "en": "Can you do me a favor?",
+    "es": "¿Me haces un paro?",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r227",
+    "en": "Get moving; the orders are piling up.",
+    "es": "Échale ganas, que se están juntando las órdenes.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r228",
+    "en": "I need this on the fly.",
+    "es": "Esto me urge, ¿me lo sacas de volada?",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r229",
+    "en": "Keep an eye on the door.",
+    "es": "Échale un ojo a la puerta.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r230",
+    "en": "The rush just died down.",
+    "es": "Ya bajó la corredera.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r231",
+    "en": "We're all caught up.",
+    "es": "Ya estamos al corriente.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r232",
+    "en": "This one's on me.",
+    "es": "Esta va por mi cuenta.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r233",
+    "en": "That's a lot of work.",
+    "es": "Es un buen de chamba.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r234",
+    "en": "Sounds good to me.",
+    "es": "Me late.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r235",
+    "en": "Cool, see you there.",
+    "es": "Sale, ahí nos vemos.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r236",
+    "en": "Give me a sec.",
+    "es": "Dame chance tantito.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r237",
+    "en": "I messed up that order.",
+    "es": "La regué con esa orden.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r238",
+    "en": "We pulled it off.",
+    "es": "Sí la armamos.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r239",
+    "en": "I barely made it on time.",
+    "es": "Llegué de puro milagro.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r240",
+    "en": "The place is packed.",
+    "es": "Está a reventar.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r241",
+    "en": "Let me through for a second.",
+    "es": "Dame chance de pasar.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r242",
+    "en": "The manager is in a bad mood.",
+    "es": "El gerente anda de malas.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r243",
+    "en": "We work really well together.",
+    "es": "Hacemos muy buen equipo.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r244",
+    "en": "I owe you one.",
+    "es": "Te debo una.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r245",
+    "en": "I'm wiped out.",
+    "es": "Ya no doy una del cansancio.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r246",
+    "en": "It's my turn to hustle.",
+    "es": "Me toca ponerme las pilas.",
+    "category": "Workplace slang",
+    "difficulty": 2
+  },
+  {
+    "id": "r247",
+    "en": "Help me get through this rush.",
+    "es": "Échame la mano para sacar esta hora pico.",
+    "category": "Workplace slang",
+    "difficulty": 3
+  },
+  {
+    "id": "r248",
+    "en": "Don't sweat it; we'll figure it out.",
+    "es": "No te apures, ahorita vemos cómo le hacemos.",
+    "category": "Workplace slang",
+    "difficulty": 3
+  },
+  {
+    "id": "r249",
+    "en": "We got hit with three big parties all at once.",
+    "es": "Nos cayeron tres grupos grandes de golpe.",
+    "category": "Workplace slang",
+    "difficulty": 3
+  },
+  {
+    "id": "r250",
+    "en": "We still have a ways to go before we're done.",
+    "es": "Todavía nos falta un buen rato para acabar.",
+    "category": "Workplace slang",
+    "difficulty": 3
+  },
+  {
+    "id": "r251",
+    "en": "Call 911.",
+    "es": "Llama al nueve uno uno.",
+    "category": "Emergencies and safety",
+    "difficulty": 1
+  },
+  {
+    "id": "r252",
+    "en": "The floor is slippery.",
+    "es": "El piso está resbaloso.",
+    "category": "Emergencies and safety",
+    "difficulty": 1
+  },
+  {
+    "id": "r253",
+    "en": "I cut my finger.",
+    "es": "Me corté un dedo.",
+    "category": "Emergencies and safety",
+    "difficulty": 1
+  },
+  {
+    "id": "r254",
+    "en": "Where's the first aid kit?",
+    "es": "¿Dónde está el botiquín?",
+    "category": "Emergencies and safety",
+    "difficulty": 1
+  },
+  {
+    "id": "r255",
+    "en": "There's broken glass here.",
+    "es": "Aquí hay vidrios rotos.",
+    "category": "Emergencies and safety",
+    "difficulty": 1
+  },
+  {
+    "id": "r256",
+    "en": "Stand back, please.",
+    "es": "Háganse para atrás, por favor.",
+    "category": "Emergencies and safety",
+    "difficulty": 1
+  },
+  {
+    "id": "r257",
+    "en": "A guest fell.",
+    "es": "Se cayó un cliente.",
+    "category": "Emergencies and safety",
+    "difficulty": 1
+  },
+  {
+    "id": "r258",
+    "en": "I smell gas.",
+    "es": "Huele a gas.",
+    "category": "Emergencies and safety",
+    "difficulty": 1
+  },
+  {
+    "id": "r259",
+    "en": "Someone needs an ambulance.",
+    "es": "Alguien necesita una ambulancia.",
+    "category": "Emergencies and safety",
+    "difficulty": 2
+  },
+  {
+    "id": "r260",
+    "en": "Keep this exit clear.",
+    "es": "Deja libre esta salida.",
+    "category": "Emergencies and safety",
+    "difficulty": 2
+  },
+  {
+    "id": "r261",
+    "en": "Don't touch that cable.",
+    "es": "No toques ese cable.",
+    "category": "Emergencies and safety",
+    "difficulty": 2
+  },
+  {
+    "id": "r262",
+    "en": "There's water leaking near the outlet.",
+    "es": "Se está saliendo agua cerca del enchufe.",
+    "category": "Emergencies and safety",
+    "difficulty": 2
+  },
+  {
+    "id": "r263",
+    "en": "I burned my hand on the tray.",
+    "es": "Me quemé la mano con la charola.",
+    "category": "Emergencies and safety",
+    "difficulty": 2
+  },
+  {
+    "id": "r264",
+    "en": "Please notify the manager right away.",
+    "es": "Por favor, avísale al gerente de inmediato.",
+    "category": "Emergencies and safety",
+    "difficulty": 2
+  },
+  {
+    "id": "r265",
+    "en": "The customer has a peanut allergy.",
+    "es": "El cliente es alérgico al cacahuate.",
+    "category": "Emergencies and safety",
+    "difficulty": 2
+  },
+  {
+    "id": "r266",
+    "en": "Don't serve that dish yet.",
+    "es": "Todavía no sirvas ese platillo.",
+    "category": "Emergencies and safety",
+    "difficulty": 2
+  },
+  {
+    "id": "r267",
+    "en": "Where is the fire extinguisher?",
+    "es": "¿Dónde está el extintor?",
+    "category": "Emergencies and safety",
+    "difficulty": 2
+  },
+  {
+    "id": "r268",
+    "en": "Follow the signs to the emergency exit.",
+    "es": "Sigan los letreros hacia la salida de emergencia.",
+    "category": "Emergencies and safety",
+    "difficulty": 2
+  },
+  {
+    "id": "r269",
+    "en": "I need you to tell me exactly what happened.",
+    "es": "Necesito que me digas exactamente qué pasó.",
+    "category": "Emergencies and safety",
+    "difficulty": 3
+  },
+  {
+    "id": "r270",
+    "en": "We can't confirm that the dish is free of allergens.",
+    "es": "No podemos confirmar que el platillo esté libre de alérgenos.",
+    "category": "Emergencies and safety",
+    "difficulty": 3
+  },
+  {
+    "id": "r271",
+    "en": "What time do you get off?",
+    "es": "¿A qué hora sales?",
+    "category": "Casual coworker conversations",
+    "difficulty": 1
+  },
+  {
+    "id": "r272",
+    "en": "Are you working tomorrow?",
+    "es": "¿Trabajas mañana?",
+    "category": "Casual coworker conversations",
+    "difficulty": 1
+  },
+  {
+    "id": "r273",
+    "en": "It's my first week here.",
+    "es": "Es mi primera semana aquí.",
+    "category": "Casual coworker conversations",
+    "difficulty": 1
+  },
+  {
+    "id": "r274",
+    "en": "How was your weekend?",
+    "es": "¿Qué tal tu fin de semana?",
+    "category": "Casual coworker conversations",
+    "difficulty": 1
+  },
+  {
+    "id": "r275",
+    "en": "Is this seat free?",
+    "es": "¿Está libre esta silla?",
+    "category": "Casual coworker conversations",
+    "difficulty": 1
+  },
+  {
+    "id": "r276",
+    "en": "Want some coffee?",
+    "es": "¿Se te antoja un café?",
+    "category": "Casual coworker conversations",
+    "difficulty": 1
+  },
+  {
+    "id": "r277",
+    "en": "Have a good shift.",
+    "es": "Que te vaya bien en tu turno.",
+    "category": "Casual coworker conversations",
+    "difficulty": 1
+  },
+  {
+    "id": "r278",
+    "en": "See you on Friday.",
+    "es": "Nos vemos el viernes.",
+    "category": "Casual coworker conversations",
+    "difficulty": 1
+  },
+  {
+    "id": "r279",
+    "en": "Enjoy your meal!",
+    "es": "¡Provecho!",
+    "category": "Casual coworker conversations",
+    "difficulty": 1
+  },
+  {
+    "id": "r280",
+    "en": "How long is our break?",
+    "es": "¿Cuánto dura nuestro descanso?",
+    "category": "Casual coworker conversations",
+    "difficulty": 1
+  },
+  {
+    "id": "r281",
+    "en": "Mind if I sit with you?",
+    "es": "¿Te molesta si me siento contigo?",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r282",
+    "en": "Did you get a chance to eat?",
+    "es": "¿Ya te dio tiempo de comer?",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r283",
+    "en": "Who are you rooting for?",
+    "es": "¿A qué equipo le vas?",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r284",
+    "en": "I take the bus to work.",
+    "es": "Me vengo al trabajo en camión.",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r285",
+    "en": "Traffic was awful today.",
+    "es": "Hoy estuvo horrible el tráfico.",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r286",
+    "en": "Can you trade shifts with me on Saturday?",
+    "es": "¿Puedes cambiar turno conmigo el sábado?",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r287",
+    "en": "I have to pick up my son after work.",
+    "es": "Tengo que recoger a mi hijo después del trabajo.",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r288",
+    "en": "I've only been here a few days.",
+    "es": "Apenas llevo unos días aquí.",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r289",
+    "en": "How long have you worked here?",
+    "es": "¿Cuánto tiempo llevas trabajando aquí?",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r290",
+    "en": "I'm practicing my Spanish with the team.",
+    "es": "Estoy practicando mi español con el equipo.",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r291",
+    "en": "Could you say that a little more slowly?",
+    "es": "¿Me lo repites un poquito más despacio?",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r292",
+    "en": "What does that word mean here?",
+    "es": "¿Qué quiere decir esa palabra aquí?",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r293",
+    "en": "How do you say that around here?",
+    "es": "¿Cómo le dicen a eso por aquí?",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r294",
+    "en": "Thanks for showing me how it's done.",
+    "es": "Gracias por enseñarme cómo se hace.",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r295",
+    "en": "Would you like to grab tacos after work?",
+    "es": "¿Quieres ir por unos tacos saliendo del trabajo?",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r296",
+    "en": "Let me know when it's my turn to take a break.",
+    "es": "Avísame cuando me toque descansar.",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r297",
+    "en": "Do you know when they post the schedule?",
+    "es": "¿Sabes cuándo publican el horario?",
+    "category": "Casual coworker conversations",
+    "difficulty": 2
+  },
+  {
+    "id": "r298",
+    "en": "I understood the first part, but I missed the rest.",
+    "es": "Entendí la primera parte, pero se me fue lo demás.",
+    "category": "Casual coworker conversations",
+    "difficulty": 3
+  },
+  {
+    "id": "r299",
+    "en": "If I say something strange, feel free to correct me.",
+    "es": "Si digo algo raro, corrígeme con confianza.",
+    "category": "Casual coworker conversations",
+    "difficulty": 3
+  },
+  {
+    "id": "r300",
+    "en": "Yesterday I finally took an order in Spanish on my own.",
+    "es": "Ayer por fin tomé una orden en español sin ayuda.",
+    "category": "Casual coworker conversations",
+    "difficulty": 3
+  }
+]

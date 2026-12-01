@@ -1,0 +1,1752 @@
+[
+  {
+    "id": "g001",
+    "en": "How's everything going?",
+    "es": "¿Qué tal todo?",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g002",
+    "en": "It's good to see you.",
+    "es": "Qué gusto verte.",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g003",
+    "en": "How have you been?",
+    "es": "¿Cómo has estado?",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g004",
+    "en": "Long time no see!",
+    "es": "¡Cuánto tiempo sin verte!",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g005",
+    "en": "Good morning, everyone.",
+    "es": "Buenos días a todos.",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g006",
+    "en": "See you tomorrow morning.",
+    "es": "Nos vemos mañana en la mañana.",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g007",
+    "en": "What's your name?",
+    "es": "¿Cómo te llamas?",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g008",
+    "en": "My friends call me Ghost.",
+    "es": "Mis amigos me dicen Ghost.",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g009",
+    "en": "Nice to meet you.",
+    "es": "Mucho gusto.",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g010",
+    "en": "Where did you grow up?",
+    "es": "¿Dónde creciste?",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g011",
+    "en": "I grew up near the beach.",
+    "es": "Crecí cerca de la playa.",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g012",
+    "en": "Have we met before?",
+    "es": "¿Ya nos conocíamos?",
+    "category": "Greetings",
+    "difficulty": 2
+  },
+  {
+    "id": "g013",
+    "en": "I think we have a friend in common.",
+    "es": "Creo que tenemos un amigo en común.",
+    "category": "Greetings",
+    "difficulty": 2
+  },
+  {
+    "id": "g014",
+    "en": "This is my son.",
+    "es": "Te presento a mi hijo.",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g015",
+    "en": "I don't think you've met my sister.",
+    "es": "Creo que todavía no conoces a mi hermana.",
+    "category": "Greetings",
+    "difficulty": 2
+  },
+  {
+    "id": "g016",
+    "en": "Come on in.",
+    "es": "Pásale.",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g017",
+    "en": "Make yourself at home.",
+    "es": "Estás en tu casa.",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g018",
+    "en": "Thanks for having me over.",
+    "es": "Gracias por invitarme a tu casa.",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g019",
+    "en": "Have a good one.",
+    "es": "Que te vaya bien.",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g020",
+    "en": "Say hi to your mom for me.",
+    "es": "Salúdame a tu mamá.",
+    "category": "Greetings",
+    "difficulty": 1
+  },
+  {
+    "id": "g021",
+    "en": "Give everyone a hug for me.",
+    "es": "Dales un abrazo a todos de mi parte.",
+    "category": "Greetings",
+    "difficulty": 2
+  },
+  {
+    "id": "g022",
+    "en": "I was just about to call you.",
+    "es": "Justo te iba a llamar.",
+    "category": "Greetings",
+    "difficulty": 2
+  },
+  {
+    "id": "g023",
+    "en": "I didn't recognize you at first.",
+    "es": "Al principio no te reconocí.",
+    "category": "Greetings",
+    "difficulty": 2
+  },
+  {
+    "id": "g024",
+    "en": "If I'd known you were coming, I would've waited for you.",
+    "es": "Si hubiera sabido que venías, te habría esperado.",
+    "category": "Greetings",
+    "difficulty": 3
+  },
+  {
+    "id": "g025",
+    "en": "Let's keep in touch.",
+    "es": "Sigamos en contacto.",
+    "category": "Greetings",
+    "difficulty": 2
+  },
+  {
+    "id": "g026",
+    "en": "Do you have any siblings?",
+    "es": "¿Tienes hermanos?",
+    "category": "Family",
+    "difficulty": 1
+  },
+  {
+    "id": "g027",
+    "en": "I'm the oldest of three.",
+    "es": "Soy el mayor de tres.",
+    "category": "Family",
+    "difficulty": 1
+  },
+  {
+    "id": "g028",
+    "en": "My son is ten.",
+    "es": "Mi hijo tiene diez años.",
+    "category": "Family",
+    "difficulty": 1
+  },
+  {
+    "id": "g029",
+    "en": "Who's picking up the kids?",
+    "es": "¿Quién va a recoger a los niños?",
+    "category": "Family",
+    "difficulty": 1
+  },
+  {
+    "id": "g030",
+    "en": "I'm taking him to school.",
+    "es": "Lo voy a llevar a la escuela.",
+    "category": "Family",
+    "difficulty": 1
+  },
+  {
+    "id": "g031",
+    "en": "She looks like her dad.",
+    "es": "Se parece a su papá.",
+    "category": "Family",
+    "difficulty": 1
+  },
+  {
+    "id": "g032",
+    "en": "My parents live nearby.",
+    "es": "Mis papás viven cerca.",
+    "category": "Family",
+    "difficulty": 1
+  },
+  {
+    "id": "g033",
+    "en": "I used to spend summers with my grandparents.",
+    "es": "Antes pasaba los veranos con mis abuelos.",
+    "category": "Family",
+    "difficulty": 2
+  },
+  {
+    "id": "g034",
+    "en": "Is that your niece?",
+    "es": "¿Ella es tu sobrina?",
+    "category": "Family",
+    "difficulty": 1
+  },
+  {
+    "id": "g035",
+    "en": "We get together every Sunday.",
+    "es": "Nos reunimos todos los domingos.",
+    "category": "Family",
+    "difficulty": 2
+  },
+  {
+    "id": "g036",
+    "en": "We take turns making dinner.",
+    "es": "Nos turnamos para preparar la cena.",
+    "category": "Family",
+    "difficulty": 2
+  },
+  {
+    "id": "g037",
+    "en": "Can you set the table at home?",
+    "es": "¿Puedes poner la mesa en casa?",
+    "category": "Family",
+    "difficulty": 1
+  },
+  {
+    "id": "g038",
+    "en": "The kids are already asleep.",
+    "es": "Los niños ya se durmieron.",
+    "category": "Family",
+    "difficulty": 2
+  },
+  {
+    "id": "g039",
+    "en": "How did school go today?",
+    "es": "¿Cómo te fue hoy en la escuela?",
+    "category": "Family",
+    "difficulty": 1
+  },
+  {
+    "id": "g040",
+    "en": "He learned to ride a bike.",
+    "es": "Aprendió a andar en bici.",
+    "category": "Family",
+    "difficulty": 2
+  },
+  {
+    "id": "g041",
+    "en": "She's starting middle school this year.",
+    "es": "Este año entra a la secundaria.",
+    "category": "Family",
+    "difficulty": 2
+  },
+  {
+    "id": "g042",
+    "en": "My cousin just had a baby.",
+    "es": "Mi prima acaba de tener un bebé.",
+    "category": "Family",
+    "difficulty": 2
+  },
+  {
+    "id": "g043",
+    "en": "Whose birthday is it today?",
+    "es": "¿Quién cumple años hoy?",
+    "category": "Family",
+    "difficulty": 1
+  },
+  {
+    "id": "g044",
+    "en": "We threw my aunt a surprise party.",
+    "es": "Le hicimos una fiesta sorpresa a mi tía.",
+    "category": "Family",
+    "difficulty": 2
+  },
+  {
+    "id": "g045",
+    "en": "My family is scattered all over.",
+    "es": "Mi familia vive en muchas partes.",
+    "category": "Family",
+    "difficulty": 2
+  },
+  {
+    "id": "g046",
+    "en": "I miss my grandma's cooking.",
+    "es": "Extraño la comida de mi abuela.",
+    "category": "Family",
+    "difficulty": 2
+  },
+  {
+    "id": "g047",
+    "en": "That's my dad's side of the family.",
+    "es": "Esa es la familia de mi papá.",
+    "category": "Family",
+    "difficulty": 2
+  },
+  {
+    "id": "g048",
+    "en": "By the time I got home, everyone was asleep.",
+    "es": "Cuando llegué a casa, ya todos estaban dormidos.",
+    "category": "Family",
+    "difficulty": 3
+  },
+  {
+    "id": "g049",
+    "en": "What were your parents like when they were young?",
+    "es": "¿Cómo eran tus papás de jóvenes?",
+    "category": "Family",
+    "difficulty": 3
+  },
+  {
+    "id": "g050",
+    "en": "I hope my son feels he can tell me anything.",
+    "es": "Espero que mi hijo sienta que puede contarme lo que sea.",
+    "category": "Family",
+    "difficulty": 3
+  },
+  {
+    "id": "g051",
+    "en": "I'm happy for you.",
+    "es": "Me da gusto por ti.",
+    "category": "Feelings",
+    "difficulty": 1
+  },
+  {
+    "id": "g052",
+    "en": "I feel a little nervous.",
+    "es": "Estoy un poco nervioso.",
+    "category": "Feelings",
+    "difficulty": 1
+  },
+  {
+    "id": "g053",
+    "en": "I'm in a good mood today.",
+    "es": "Hoy estoy de buenas.",
+    "category": "Feelings",
+    "difficulty": 1
+  },
+  {
+    "id": "g054",
+    "en": "I feel much better now.",
+    "es": "Ya me siento mucho mejor.",
+    "category": "Feelings",
+    "difficulty": 1
+  },
+  {
+    "id": "g055",
+    "en": "Did something upset you?",
+    "es": "¿Algo te molestó?",
+    "category": "Feelings",
+    "difficulty": 1
+  },
+  {
+    "id": "g056",
+    "en": "I'm still waking up.",
+    "es": "Apenas me estoy despertando.",
+    "category": "Feelings",
+    "difficulty": 1
+  },
+  {
+    "id": "g057",
+    "en": "I couldn't stop laughing.",
+    "es": "No podía parar de reírme.",
+    "category": "Feelings",
+    "difficulty": 2
+  },
+  {
+    "id": "g058",
+    "en": "I was embarrassed to ask.",
+    "es": "Me dio pena preguntar.",
+    "category": "Feelings",
+    "difficulty": 2
+  },
+  {
+    "id": "g059",
+    "en": "It makes me sad to see you like this.",
+    "es": "Me da tristeza verte así.",
+    "category": "Feelings",
+    "difficulty": 2
+  },
+  {
+    "id": "g060",
+    "en": "That was a relief.",
+    "es": "Qué alivio.",
+    "category": "Feelings",
+    "difficulty": 2
+  },
+  {
+    "id": "g061",
+    "en": "I'm really excited about the trip.",
+    "es": "Me emociona mucho el viaje.",
+    "category": "Feelings",
+    "difficulty": 1
+  },
+  {
+    "id": "g062",
+    "en": "I was worried about you.",
+    "es": "Estaba preocupado por ti.",
+    "category": "Feelings",
+    "difficulty": 2
+  },
+  {
+    "id": "g063",
+    "en": "Do you want to talk about it?",
+    "es": "¿Quieres hablar de eso?",
+    "category": "Feelings",
+    "difficulty": 1
+  },
+  {
+    "id": "g064",
+    "en": "I'd rather have a little quiet.",
+    "es": "Prefiero un poco de silencio.",
+    "category": "Feelings",
+    "difficulty": 2
+  },
+  {
+    "id": "g065",
+    "en": "I needed to get that off my chest.",
+    "es": "Necesitaba desahogarme.",
+    "category": "Feelings",
+    "difficulty": 2
+  },
+  {
+    "id": "g066",
+    "en": "That caught me off guard.",
+    "es": "Eso me tomó por sorpresa.",
+    "category": "Feelings",
+    "difficulty": 2
+  },
+  {
+    "id": "g067",
+    "en": "I get frustrated when I can't find the words.",
+    "es": "Me frustro cuando no encuentro las palabras.",
+    "category": "Feelings",
+    "difficulty": 2
+  },
+  {
+    "id": "g068",
+    "en": "I feel more confident each day.",
+    "es": "Cada día me siento más seguro.",
+    "category": "Feelings",
+    "difficulty": 2
+  },
+  {
+    "id": "g069",
+    "en": "It took me a while to calm down.",
+    "es": "Me tardé un rato en calmarme.",
+    "category": "Feelings",
+    "difficulty": 2
+  },
+  {
+    "id": "g070",
+    "en": "I don't take it personally.",
+    "es": "No me lo tomo a pecho.",
+    "category": "Feelings",
+    "difficulty": 2
+  },
+  {
+    "id": "g071",
+    "en": "I didn't mean for it to sound harsh.",
+    "es": "No quería que sonara tan duro.",
+    "category": "Feelings",
+    "difficulty": 3
+  },
+  {
+    "id": "g072",
+    "en": "It's a mix of nerves and excitement.",
+    "es": "Es una mezcla de nervios y emoción.",
+    "category": "Feelings",
+    "difficulty": 3
+  },
+  {
+    "id": "g073",
+    "en": "I hadn't laughed like that in ages.",
+    "es": "Hacía mucho que no me reía así.",
+    "category": "Feelings",
+    "difficulty": 2
+  },
+  {
+    "id": "g074",
+    "en": "It helps me to say it out loud.",
+    "es": "Me ayuda decirlo en voz alta.",
+    "category": "Feelings",
+    "difficulty": 3
+  },
+  {
+    "id": "g075",
+    "en": "I wish I could explain how I feel.",
+    "es": "Ojalá pudiera explicar cómo me siento.",
+    "category": "Feelings",
+    "difficulty": 3
+  },
+  {
+    "id": "g076",
+    "en": "What does that word mean?",
+    "es": "¿Qué significa esa palabra?",
+    "category": "Questions",
+    "difficulty": 1
+  },
+  {
+    "id": "g077",
+    "en": "How do you spell your last name?",
+    "es": "¿Cómo se escribe tu apellido?",
+    "category": "Questions",
+    "difficulty": 1
+  },
+  {
+    "id": "g078",
+    "en": "Could you say that a little slower?",
+    "es": "¿Podrías decirlo un poco más despacio?",
+    "category": "Questions",
+    "difficulty": 1
+  },
+  {
+    "id": "g079",
+    "en": "Which one do you prefer?",
+    "es": "¿Cuál prefieres?",
+    "category": "Questions",
+    "difficulty": 1
+  },
+  {
+    "id": "g080",
+    "en": "Who told you that?",
+    "es": "¿Quién te dijo eso?",
+    "category": "Questions",
+    "difficulty": 1
+  },
+  {
+    "id": "g081",
+    "en": "Is this seat taken?",
+    "es": "¿Está ocupado este asiento?",
+    "category": "Questions",
+    "difficulty": 1
+  },
+  {
+    "id": "g082",
+    "en": "Where did you leave the keys?",
+    "es": "¿Dónde dejaste las llaves?",
+    "category": "Questions",
+    "difficulty": 1
+  },
+  {
+    "id": "g083",
+    "en": "Which day works for you?",
+    "es": "¿Qué día te conviene?",
+    "category": "Questions",
+    "difficulty": 1
+  },
+  {
+    "id": "g084",
+    "en": "What are you looking for?",
+    "es": "¿Qué buscas?",
+    "category": "Questions",
+    "difficulty": 1
+  },
+  {
+    "id": "g085",
+    "en": "Do you remember what it was called?",
+    "es": "¿Te acuerdas de cómo se llamaba?",
+    "category": "Questions",
+    "difficulty": 2
+  },
+  {
+    "id": "g086",
+    "en": "What made you change your mind?",
+    "es": "¿Qué te hizo cambiar de opinión?",
+    "category": "Questions",
+    "difficulty": 2
+  },
+  {
+    "id": "g087",
+    "en": "How long have you lived here?",
+    "es": "¿Cuánto tiempo llevas viviendo aquí?",
+    "category": "Questions",
+    "difficulty": 2
+  },
+  {
+    "id": "g088",
+    "en": "What do you mean by that?",
+    "es": "¿A qué te refieres con eso?",
+    "category": "Questions",
+    "difficulty": 2
+  },
+  {
+    "id": "g089",
+    "en": "Could you give me an example?",
+    "es": "¿Me podrías dar un ejemplo?",
+    "category": "Questions",
+    "difficulty": 2
+  },
+  {
+    "id": "g090",
+    "en": "Does it matter which one I use?",
+    "es": "¿Importa cuál use?",
+    "category": "Questions",
+    "difficulty": 2
+  },
+  {
+    "id": "g091",
+    "en": "What happened after that?",
+    "es": "¿Y luego qué pasó?",
+    "category": "Questions",
+    "difficulty": 2
+  },
+  {
+    "id": "g092",
+    "en": "How did you find out?",
+    "es": "¿Cómo te enteraste?",
+    "category": "Questions",
+    "difficulty": 2
+  },
+  {
+    "id": "g093",
+    "en": "Who else is coming with us?",
+    "es": "¿Quién más viene con nosotros?",
+    "category": "Questions",
+    "difficulty": 2
+  },
+  {
+    "id": "g094",
+    "en": "How often do you go there?",
+    "es": "¿Cada cuándo vas por allá?",
+    "category": "Questions",
+    "difficulty": 2
+  },
+  {
+    "id": "g095",
+    "en": "Can I ask you something personal?",
+    "es": "¿Te puedo hacer una pregunta personal?",
+    "category": "Questions",
+    "difficulty": 2
+  },
+  {
+    "id": "g096",
+    "en": "What would've happened if we'd missed it?",
+    "es": "¿Qué habría pasado si nos lo hubiéramos perdido?",
+    "category": "Questions",
+    "difficulty": 3
+  },
+  {
+    "id": "g097",
+    "en": "Do you happen to know who left this here?",
+    "es": "¿De casualidad sabes quién dejó esto aquí?",
+    "category": "Questions",
+    "difficulty": 3
+  },
+  {
+    "id": "g098",
+    "en": "What would you do in my place?",
+    "es": "¿Qué harías tú en mi lugar?",
+    "category": "Questions",
+    "difficulty": 3
+  },
+  {
+    "id": "g099",
+    "en": "Did I understand you correctly?",
+    "es": "¿Te entendí bien?",
+    "category": "Questions",
+    "difficulty": 2
+  },
+  {
+    "id": "g100",
+    "en": "What do you wish people asked you more often?",
+    "es": "¿Qué te gustaría que la gente te preguntara más seguido?",
+    "category": "Questions",
+    "difficulty": 3
+  },
+  {
+    "id": "g101",
+    "en": "What do you do for fun?",
+    "es": "¿Qué haces para divertirte?",
+    "category": "Hobbies",
+    "difficulty": 1
+  },
+  {
+    "id": "g102",
+    "en": "I make music in my spare time.",
+    "es": "Hago música en mi tiempo libre.",
+    "category": "Hobbies",
+    "difficulty": 1
+  },
+  {
+    "id": "g103",
+    "en": "What kind of music do you like?",
+    "es": "¿Qué tipo de música te gusta?",
+    "category": "Hobbies",
+    "difficulty": 1
+  },
+  {
+    "id": "g104",
+    "en": "I play guitar by ear.",
+    "es": "Toco la guitarra de oído.",
+    "category": "Hobbies",
+    "difficulty": 1
+  },
+  {
+    "id": "g105",
+    "en": "I've been writing songs for years.",
+    "es": "Llevo años escribiendo canciones.",
+    "category": "Hobbies",
+    "difficulty": 2
+  },
+  {
+    "id": "g106",
+    "en": "Want to hear what I recorded?",
+    "es": "¿Quieres escuchar lo que grabé?",
+    "category": "Hobbies",
+    "difficulty": 1
+  },
+  {
+    "id": "g107",
+    "en": "That chorus is stuck in my head.",
+    "es": "Se me pegó ese coro.",
+    "category": "Hobbies",
+    "difficulty": 2
+  },
+  {
+    "id": "g108",
+    "en": "I like to take pictures at night.",
+    "es": "Me gusta tomar fotos de noche.",
+    "category": "Hobbies",
+    "difficulty": 2
+  },
+  {
+    "id": "g109",
+    "en": "Do you play video games?",
+    "es": "¿Juegas videojuegos?",
+    "category": "Hobbies",
+    "difficulty": 1
+  },
+  {
+    "id": "g110",
+    "en": "What's your favorite movie?",
+    "es": "¿Cuál es tu película favorita?",
+    "category": "Hobbies",
+    "difficulty": 1
+  },
+  {
+    "id": "g111",
+    "en": "I'm halfway through the book.",
+    "es": "Voy a la mitad del libro.",
+    "category": "Hobbies",
+    "difficulty": 2
+  },
+  {
+    "id": "g112",
+    "en": "Please don't spoil the ending.",
+    "es": "Por favor, no me cuentes el final.",
+    "category": "Hobbies",
+    "difficulty": 2
+  },
+  {
+    "id": "g113",
+    "en": "I taught myself how to draw.",
+    "es": "Aprendí a dibujar por mi cuenta.",
+    "category": "Hobbies",
+    "difficulty": 2
+  },
+  {
+    "id": "g114",
+    "en": "I want to get back into painting.",
+    "es": "Quiero volver a pintar.",
+    "category": "Hobbies",
+    "difficulty": 2
+  },
+  {
+    "id": "g115",
+    "en": "We found a trail with an ocean view.",
+    "es": "Encontramos un sendero con vista al mar.",
+    "category": "Hobbies",
+    "difficulty": 2
+  },
+  {
+    "id": "g116",
+    "en": "I like to cook with my son.",
+    "es": "Me gusta cocinar con mi hijo.",
+    "category": "Hobbies",
+    "difficulty": 1
+  },
+  {
+    "id": "g117",
+    "en": "Where did you learn to dance?",
+    "es": "¿Dónde aprendiste a bailar?",
+    "category": "Hobbies",
+    "difficulty": 2
+  },
+  {
+    "id": "g118",
+    "en": "I get hooked on documentaries.",
+    "es": "Me engancho con los documentales.",
+    "category": "Hobbies",
+    "difficulty": 2
+  },
+  {
+    "id": "g119",
+    "en": "Which podcast would you recommend?",
+    "es": "¿Qué pódcast me recomendarías?",
+    "category": "Hobbies",
+    "difficulty": 2
+  },
+  {
+    "id": "g120",
+    "en": "I collect old records.",
+    "es": "Colecciono discos de vinilo antiguos.",
+    "category": "Hobbies",
+    "difficulty": 1
+  },
+  {
+    "id": "g121",
+    "en": "I haven't had time to practice lately.",
+    "es": "Últimamente no he tenido tiempo de practicar.",
+    "category": "Hobbies",
+    "difficulty": 2
+  },
+  {
+    "id": "g122",
+    "en": "I'm trying out a new recipe.",
+    "es": "Estoy probando una receta nueva.",
+    "category": "Hobbies",
+    "difficulty": 2
+  },
+  {
+    "id": "g123",
+    "en": "If I had a free afternoon, I'd go to the studio.",
+    "es": "Si tuviera una tarde libre, iría al estudio.",
+    "category": "Hobbies",
+    "difficulty": 3
+  },
+  {
+    "id": "g124",
+    "en": "What I like most is making something from scratch.",
+    "es": "Lo que más me gusta es crear algo desde cero.",
+    "category": "Hobbies",
+    "difficulty": 3
+  },
+  {
+    "id": "g125",
+    "en": "Let's go see a band play live.",
+    "es": "Vamos a ver a una banda en vivo.",
+    "category": "Hobbies",
+    "difficulty": 2
+  },
+  {
+    "id": "g126",
+    "en": "What position do you play?",
+    "es": "¿En qué posición juegas?",
+    "category": "Sports",
+    "difficulty": 1
+  },
+  {
+    "id": "g127",
+    "en": "I root for the Eagles.",
+    "es": "Le voy a los Eagles.",
+    "category": "Sports",
+    "difficulty": 1
+  },
+  {
+    "id": "g128",
+    "en": "What's the score?",
+    "es": "¿Cómo va el marcador?",
+    "category": "Sports",
+    "difficulty": 1
+  },
+  {
+    "id": "g129",
+    "en": "The game is tied.",
+    "es": "El partido está empatado.",
+    "category": "Sports",
+    "difficulty": 1
+  },
+  {
+    "id": "g130",
+    "en": "When does the second half start?",
+    "es": "¿Cuándo empieza el segundo tiempo?",
+    "category": "Sports",
+    "difficulty": 1
+  },
+  {
+    "id": "g131",
+    "en": "Did you see that pass?",
+    "es": "¿Viste ese pase?",
+    "category": "Sports",
+    "difficulty": 1
+  },
+  {
+    "id": "g132",
+    "en": "They scored in the last minute.",
+    "es": "Anotaron en el último minuto.",
+    "category": "Sports",
+    "difficulty": 2
+  },
+  {
+    "id": "g133",
+    "en": "We lost by one point.",
+    "es": "Perdimos por un punto.",
+    "category": "Sports",
+    "difficulty": 2
+  },
+  {
+    "id": "g134",
+    "en": "The referee called a foul.",
+    "es": "El árbitro marcó una falta.",
+    "category": "Sports",
+    "difficulty": 2
+  },
+  {
+    "id": "g135",
+    "en": "It went into overtime.",
+    "es": "Se fueron a tiempo extra.",
+    "category": "Sports",
+    "difficulty": 2
+  },
+  {
+    "id": "g136",
+    "en": "I train jiu-jitsu twice a week.",
+    "es": "Entreno jiu-jitsu dos veces por semana.",
+    "category": "Sports",
+    "difficulty": 1
+  },
+  {
+    "id": "g137",
+    "en": "Who's coaching today?",
+    "es": "¿Quién va a dar la clase hoy?",
+    "category": "Sports",
+    "difficulty": 1
+  },
+  {
+    "id": "g138",
+    "en": "Let's warm up before we start.",
+    "es": "Vamos a calentar antes de empezar.",
+    "category": "Sports",
+    "difficulty": 2
+  },
+  {
+    "id": "g139",
+    "en": "Do you want to train together?",
+    "es": "¿Quieres entrenar conmigo?",
+    "category": "Sports",
+    "difficulty": 1
+  },
+  {
+    "id": "g140",
+    "en": "Go easy on my left knee.",
+    "es": "Con cuidado con mi rodilla izquierda.",
+    "category": "Sports",
+    "difficulty": 2
+  },
+  {
+    "id": "g141",
+    "en": "I'm getting back in shape.",
+    "es": "Estoy recuperando la condición física.",
+    "category": "Sports",
+    "difficulty": 2
+  },
+  {
+    "id": "g142",
+    "en": "I need a water break.",
+    "es": "Necesito parar a tomar agua.",
+    "category": "Sports",
+    "difficulty": 1
+  },
+  {
+    "id": "g143",
+    "en": "How many rounds are left?",
+    "es": "¿Cuántos rounds quedan?",
+    "category": "Sports",
+    "difficulty": 2
+  },
+  {
+    "id": "g144",
+    "en": "She qualified for the final.",
+    "es": "Clasificó a la final.",
+    "category": "Sports",
+    "difficulty": 2
+  },
+  {
+    "id": "g145",
+    "en": "He broke his personal record.",
+    "es": "Superó su marca personal.",
+    "category": "Sports",
+    "difficulty": 2
+  },
+  {
+    "id": "g146",
+    "en": "I had front-row seats.",
+    "es": "Tenía asientos en primera fila.",
+    "category": "Sports",
+    "difficulty": 2
+  },
+  {
+    "id": "g147",
+    "en": "We would've won if we'd had more time.",
+    "es": "Habríamos ganado si hubiéramos tenido más tiempo.",
+    "category": "Sports",
+    "difficulty": 3
+  },
+  {
+    "id": "g148",
+    "en": "They played better in the second half.",
+    "es": "Jugaron mejor en el segundo tiempo.",
+    "category": "Sports",
+    "difficulty": 2
+  },
+  {
+    "id": "g149",
+    "en": "Even though we lost, I'm proud of the team.",
+    "es": "Aunque perdimos, estoy orgulloso del equipo.",
+    "category": "Sports",
+    "difficulty": 3
+  },
+  {
+    "id": "g150",
+    "en": "I signed up for a tournament.",
+    "es": "Me inscribí en un torneo.",
+    "category": "Sports",
+    "difficulty": 2
+  },
+  {
+    "id": "g151",
+    "en": "How did you two meet?",
+    "es": "¿Cómo se conocieron ustedes dos?",
+    "category": "Relationships",
+    "difficulty": 1
+  },
+  {
+    "id": "g152",
+    "en": "We've been friends since school.",
+    "es": "Somos amigos desde la escuela.",
+    "category": "Relationships",
+    "difficulty": 1
+  },
+  {
+    "id": "g153",
+    "en": "She always makes me laugh.",
+    "es": "Ella siempre me hace reír.",
+    "category": "Relationships",
+    "difficulty": 1
+  },
+  {
+    "id": "g154",
+    "en": "I can count on him.",
+    "es": "Puedo contar con él.",
+    "category": "Relationships",
+    "difficulty": 2
+  },
+  {
+    "id": "g155",
+    "en": "Thanks for listening to me.",
+    "es": "Gracias por escucharme.",
+    "category": "Relationships",
+    "difficulty": 1
+  },
+  {
+    "id": "g156",
+    "en": "I appreciate what you did for me.",
+    "es": "Te agradezco lo que hiciste por mí.",
+    "category": "Relationships",
+    "difficulty": 2
+  },
+  {
+    "id": "g157",
+    "en": "Are we okay?",
+    "es": "¿Estamos bien?",
+    "category": "Relationships",
+    "difficulty": 1
+  },
+  {
+    "id": "g158",
+    "en": "I owe you an apology.",
+    "es": "Te debo una disculpa.",
+    "category": "Relationships",
+    "difficulty": 2
+  },
+  {
+    "id": "g159",
+    "en": "I didn't mean to hurt you.",
+    "es": "No fue mi intención lastimarte.",
+    "category": "Relationships",
+    "difficulty": 2
+  },
+  {
+    "id": "g160",
+    "en": "Can we start over?",
+    "es": "¿Podemos empezar de nuevo?",
+    "category": "Relationships",
+    "difficulty": 2
+  },
+  {
+    "id": "g161",
+    "en": "Let's talk when we're calmer.",
+    "es": "Hablemos cuando estemos más tranquilos.",
+    "category": "Relationships",
+    "difficulty": 2
+  },
+  {
+    "id": "g162",
+    "en": "I think there was a misunderstanding.",
+    "es": "Creo que hubo un malentendido.",
+    "category": "Relationships",
+    "difficulty": 2
+  },
+  {
+    "id": "g163",
+    "en": "I see where you're coming from.",
+    "es": "Entiendo tu punto de vista.",
+    "category": "Relationships",
+    "difficulty": 2
+  },
+  {
+    "id": "g164",
+    "en": "I'm here if you need me.",
+    "es": "Aquí estoy si me necesitas.",
+    "category": "Relationships",
+    "difficulty": 1
+  },
+  {
+    "id": "g165",
+    "en": "Don't feel like you have to answer.",
+    "es": "No sientas que tienes que contestar.",
+    "category": "Relationships",
+    "difficulty": 2
+  },
+  {
+    "id": "g166",
+    "en": "I'd rather you tell me directly.",
+    "es": "Prefiero que me lo digas directamente.",
+    "category": "Relationships",
+    "difficulty": 2
+  },
+  {
+    "id": "g167",
+    "en": "We don't always agree.",
+    "es": "No siempre estamos de acuerdo.",
+    "category": "Relationships",
+    "difficulty": 2
+  },
+  {
+    "id": "g168",
+    "en": "We have a lot in common.",
+    "es": "Tenemos mucho en común.",
+    "category": "Relationships",
+    "difficulty": 2
+  },
+  {
+    "id": "g169",
+    "en": "Do you want to go out with me?",
+    "es": "¿Quieres salir conmigo?",
+    "category": "Relationships",
+    "difficulty": 1
+  },
+  {
+    "id": "g170",
+    "en": "I had a great time with you.",
+    "es": "Me la pasé muy bien contigo.",
+    "category": "Relationships",
+    "difficulty": 2
+  },
+  {
+    "id": "g171",
+    "en": "I haven't heard from her in months.",
+    "es": "Hace meses que no sé nada de ella.",
+    "category": "Relationships",
+    "difficulty": 2
+  },
+  {
+    "id": "g172",
+    "en": "We've grown apart over the years.",
+    "es": "Con los años nos hemos distanciado.",
+    "category": "Relationships",
+    "difficulty": 3
+  },
+  {
+    "id": "g173",
+    "en": "I wish we'd stayed in touch.",
+    "es": "Ojalá hubiéramos seguido en contacto.",
+    "category": "Relationships",
+    "difficulty": 3
+  },
+  {
+    "id": "g174",
+    "en": "It means a lot that you remembered.",
+    "es": "Significa mucho para mí que te hayas acordado.",
+    "category": "Relationships",
+    "difficulty": 3
+  },
+  {
+    "id": "g175",
+    "en": "Take whatever time you need.",
+    "es": "Tómate el tiempo que necesites.",
+    "category": "Relationships",
+    "difficulty": 3
+  },
+  {
+    "id": "g176",
+    "en": "Are you free on Saturday?",
+    "es": "¿Estás libre el sábado?",
+    "category": "Social plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g177",
+    "en": "Want to grab a coffee?",
+    "es": "¿Vamos por un café?",
+    "category": "Social plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g178",
+    "en": "Let's meet outside.",
+    "es": "Nos vemos afuera.",
+    "category": "Social plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g179",
+    "en": "Can I bring a friend?",
+    "es": "¿Puedo llevar a un amigo?",
+    "category": "Social plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g180",
+    "en": "Should I bring anything?",
+    "es": "¿Llevo algo?",
+    "category": "Social plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g181",
+    "en": "I'll meet you at the entrance.",
+    "es": "Te veo en la entrada.",
+    "category": "Social plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g182",
+    "en": "Let me know when you get there.",
+    "es": "Avísame cuando llegues.",
+    "category": "Social plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g183",
+    "en": "I'll text you the address.",
+    "es": "Te mando la dirección por mensaje.",
+    "category": "Social plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g184",
+    "en": "We can walk there from my house.",
+    "es": "Podemos ir caminando desde mi casa.",
+    "category": "Social plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g185",
+    "en": "I'm running ten minutes late.",
+    "es": "Voy diez minutos tarde.",
+    "category": "Social plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g186",
+    "en": "Go ahead and start without me.",
+    "es": "Vayan empezando sin mí.",
+    "category": "Social plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g187",
+    "en": "Can we move it to Sunday?",
+    "es": "¿Lo podemos pasar al domingo?",
+    "category": "Social plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g188",
+    "en": "Something came up at home.",
+    "es": "Me salió un imprevisto en casa.",
+    "category": "Social plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g189",
+    "en": "Let's leave it for another day.",
+    "es": "Mejor lo dejamos para otro día.",
+    "category": "Social plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g190",
+    "en": "I'll let you know tomorrow for sure.",
+    "es": "Mañana te confirmo sin falta.",
+    "category": "Social plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g191",
+    "en": "Save me a seat if you can.",
+    "es": "Guárdame un lugar si puedes.",
+    "category": "Social plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g192",
+    "en": "Is everyone here already?",
+    "es": "¿Ya llegaron todos?",
+    "category": "Social plans",
+    "difficulty": 1
+  },
+  {
+    "id": "g193",
+    "en": "We can split the cost.",
+    "es": "Podemos dividir el gasto.",
+    "category": "Social plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g194",
+    "en": "This one's my treat.",
+    "es": "Esta vez invito yo.",
+    "category": "Social plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g195",
+    "en": "Thanks for giving me a ride home.",
+    "es": "Gracias por llevarme a casa.",
+    "category": "Social plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g196",
+    "en": "What did you do last weekend?",
+    "es": "¿Qué hiciste el fin de semana pasado?",
+    "category": "Social plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g197",
+    "en": "We stayed up talking until dawn.",
+    "es": "Nos quedamos platicando hasta el amanecer.",
+    "category": "Social plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g198",
+    "en": "If it rains, we can meet at my place.",
+    "es": "Si llueve, nos podemos ver en mi casa.",
+    "category": "Social plans",
+    "difficulty": 3
+  },
+  {
+    "id": "g199",
+    "en": "I would've loved to go with you.",
+    "es": "Me habría encantado ir contigo.",
+    "category": "Social plans",
+    "difficulty": 3
+  },
+  {
+    "id": "g200",
+    "en": "Next time, let's invite your brother too.",
+    "es": "La próxima vez invitemos también a tu hermano.",
+    "category": "Social plans",
+    "difficulty": 2
+  },
+  {
+    "id": "g201",
+    "en": "What do you think of the idea?",
+    "es": "¿Qué te parece la idea?",
+    "category": "Opinions",
+    "difficulty": 1
+  },
+  {
+    "id": "g202",
+    "en": "I liked the first one better.",
+    "es": "Me gustó más el primero.",
+    "category": "Opinions",
+    "difficulty": 1
+  },
+  {
+    "id": "g203",
+    "en": "That sounds fair to me.",
+    "es": "Me parece justo.",
+    "category": "Opinions",
+    "difficulty": 1
+  },
+  {
+    "id": "g204",
+    "en": "I'm not so sure.",
+    "es": "No estoy tan seguro.",
+    "category": "Opinions",
+    "difficulty": 1
+  },
+  {
+    "id": "g205",
+    "en": "It depends on the situation.",
+    "es": "Depende de la situación.",
+    "category": "Opinions",
+    "difficulty": 2
+  },
+  {
+    "id": "g206",
+    "en": "I hadn't thought of it that way.",
+    "es": "No lo había pensado así.",
+    "category": "Opinions",
+    "difficulty": 2
+  },
+  {
+    "id": "g207",
+    "en": "I see one problem with that.",
+    "es": "Le veo un problema a eso.",
+    "category": "Opinions",
+    "difficulty": 2
+  },
+  {
+    "id": "g208",
+    "en": "I think it's worth it.",
+    "es": "Creo que vale la pena.",
+    "category": "Opinions",
+    "difficulty": 1
+  },
+  {
+    "id": "g209",
+    "en": "I'd prefer something simpler.",
+    "es": "Preferiría algo más sencillo.",
+    "category": "Opinions",
+    "difficulty": 2
+  },
+  {
+    "id": "g210",
+    "en": "For me, the hardest part is listening.",
+    "es": "Para mí, lo más difícil es entender lo que oigo.",
+    "category": "Opinions",
+    "difficulty": 2
+  },
+  {
+    "id": "g211",
+    "en": "That makes sense now.",
+    "es": "Ahora sí tiene sentido.",
+    "category": "Opinions",
+    "difficulty": 2
+  },
+  {
+    "id": "g212",
+    "en": "I'm somewhere in the middle.",
+    "es": "Mi opinión está en un punto intermedio.",
+    "category": "Opinions",
+    "difficulty": 2
+  },
+  {
+    "id": "g213",
+    "en": "I like it more than I expected.",
+    "es": "Me gusta más de lo que esperaba.",
+    "category": "Opinions",
+    "difficulty": 2
+  },
+  {
+    "id": "g214",
+    "en": "I don't think that's the whole story.",
+    "es": "No creo que eso sea todo lo que pasó.",
+    "category": "Opinions",
+    "difficulty": 2
+  },
+  {
+    "id": "g215",
+    "en": "I understand both sides.",
+    "es": "Entiendo las dos posturas.",
+    "category": "Opinions",
+    "difficulty": 2
+  },
+  {
+    "id": "g216",
+    "en": "You've got a point.",
+    "es": "Tienes razón en eso.",
+    "category": "Opinions",
+    "difficulty": 2
+  },
+  {
+    "id": "g217",
+    "en": "It doesn't seem necessary to me.",
+    "es": "No me parece necesario.",
+    "category": "Opinions",
+    "difficulty": 2
+  },
+  {
+    "id": "g218",
+    "en": "I'd pick the quieter place.",
+    "es": "Yo escogería el lugar más tranquilo.",
+    "category": "Opinions",
+    "difficulty": 2
+  },
+  {
+    "id": "g219",
+    "en": "What convinced you in the end?",
+    "es": "¿Qué te convenció al final?",
+    "category": "Opinions",
+    "difficulty": 3
+  },
+  {
+    "id": "g220",
+    "en": "It might work if we make a few changes.",
+    "es": "Podría funcionar si hacemos algunos cambios.",
+    "category": "Opinions",
+    "difficulty": 3
+  },
+  {
+    "id": "g221",
+    "en": "As far as I know, that's how it works.",
+    "es": "Hasta donde sé, así funciona.",
+    "category": "Opinions",
+    "difficulty": 3
+  },
+  {
+    "id": "g222",
+    "en": "I doubt they'll change the rules.",
+    "es": "Dudo que cambien las reglas.",
+    "category": "Opinions",
+    "difficulty": 3
+  },
+  {
+    "id": "g223",
+    "en": "It surprised me that so many people agreed.",
+    "es": "Me sorprendió que tanta gente estuviera de acuerdo.",
+    "category": "Opinions",
+    "difficulty": 3
+  },
+  {
+    "id": "g224",
+    "en": "I'd like to hear your reasons.",
+    "es": "Me gustaría escuchar tus razones.",
+    "category": "Opinions",
+    "difficulty": 2
+  },
+  {
+    "id": "g225",
+    "en": "Even if we disagree, I appreciate your honesty.",
+    "es": "Aunque no estemos de acuerdo, agradezco tu sinceridad.",
+    "category": "Opinions",
+    "difficulty": 3
+  },
+  {
+    "id": "g226",
+    "en": "What's up, man?",
+    "es": "¿Qué onda, güey?",
+    "category": "Mexican expressions",
+    "difficulty": 1
+  },
+  {
+    "id": "g227",
+    "en": "How cool!",
+    "es": "¡Qué padre!",
+    "category": "Mexican expressions",
+    "difficulty": 1
+  },
+  {
+    "id": "g228",
+    "en": "That's really nice of you.",
+    "es": "Qué buena onda de tu parte.",
+    "category": "Mexican expressions",
+    "difficulty": 1
+  },
+  {
+    "id": "g229",
+    "en": "Seriously? You met him?",
+    "es": "¿A poco sí lo conociste?",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g230",
+    "en": "No way, I can't believe it!",
+    "es": "¡No manches, no lo puedo creer!",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g231",
+    "en": "Sure, sounds good.",
+    "es": "Sale, me parece bien.",
+    "category": "Mexican expressions",
+    "difficulty": 1
+  },
+  {
+    "id": "g232",
+    "en": "Honestly, I was sleepy.",
+    "es": "La neta, tenía sueño.",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g233",
+    "en": "I've got a lot on my mind.",
+    "es": "Traigo muchas cosas en la cabeza.",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g234",
+    "en": "It finally clicked for me.",
+    "es": "Por fin me cayó el veinte.",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g235",
+    "en": "I'm a little short on cash.",
+    "es": "Ando corto de lana.",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g236",
+    "en": "What a bummer!",
+    "es": "¡Qué mala onda!",
+    "category": "Mexican expressions",
+    "difficulty": 1
+  },
+  {
+    "id": "g237",
+    "en": "I messed up the date.",
+    "es": "La regué con la fecha.",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g238",
+    "en": "Don't pay any attention to him.",
+    "es": "Ni le hagas caso.",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g239",
+    "en": "He thinks he's all that.",
+    "es": "Se cree la gran cosa.",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g240",
+    "en": "I get along great with her.",
+    "es": "Me cae muy bien.",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g241",
+    "en": "Time flew by.",
+    "es": "Se me fue el tiempo volando.",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g242",
+    "en": "I was about to head out.",
+    "es": "Ya mero me iba.",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g243",
+    "en": "Just a little bit more.",
+    "es": "Nomás un poquito más.",
+    "category": "Mexican expressions",
+    "difficulty": 1
+  },
+  {
+    "id": "g244",
+    "en": "That's enough for me, thanks.",
+    "es": "Con eso tengo, gracias.",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g245",
+    "en": "I didn't catch the joke.",
+    "es": "No le agarré la onda al chiste.",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g246",
+    "en": "I was only kidding around.",
+    "es": "Nomás estaba echando relajo.",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g247",
+    "en": "I got so caught up talking that I missed my stop.",
+    "es": "Me piqué tanto con la plática que se me pasó la parada.",
+    "category": "Mexican expressions",
+    "difficulty": 3
+  },
+  {
+    "id": "g248",
+    "en": "We hit it off right away.",
+    "es": "Hicimos clic luego luego.",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g249",
+    "en": "Don't leave me hanging with the story.",
+    "es": "No me dejes con la duda de cómo acabó la historia.",
+    "category": "Mexican expressions",
+    "difficulty": 2
+  },
+  {
+    "id": "g250",
+    "en": "It was a close call, but we made it.",
+    "es": "Por poco no la libramos, pero al final sí se pudo.",
+    "category": "Mexican expressions",
+    "difficulty": 3
+  }
+]
