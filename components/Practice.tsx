@@ -55,7 +55,7 @@ export default function Practice(props:Props){
 function Player({mode,phrases,read,save,onXP,onExit}:Props){
   const settings=read('settings')||{};
   const [phase,setPhase]=useState<'setup'|'play'|'done'>('setup');
-  const [minutes,setMinutes]=useState(30),[seconds,setSeconds]=useState(60);
+  const [minutes,setMinutes]=useState<number>([5,10,15,20,30,60].includes(settings.dailyGoal)?settings.dailyGoal:30),[seconds,setSeconds]=useState(60);
   const [style,setStyle]=useState('Choices'),[speed,setSpeed]=useState(1),[boardSize,setBoardSize]=useState(4);
   const [audioBoard,setAudioBoard]=useState(false),[timedBoard,setTimedBoard]=useState(false),[advanced,setAdvanced]=useState(false);
   const [deck,setDeck]=useState<Phrase[]>([]),[turn,setTurn]=useState<Turn|null>(null),[idx,setIdx]=useState(0);
@@ -76,7 +76,12 @@ function Player({mode,phrases,read,save,onXP,onExit}:Props){
     const state=learning.current,ordered=priority(phrases,state);
     let group=ordered;
     if(mode===QUICK)group=ordered.filter(p=>dueSkill(state,p.id));
-    if(mode===DAILY)group=daily(phrases,state,minutes,Number(settings.newPerDay??settings.newPhrases??8));
+    if(mode===DAILY){
+      const selected=daily(phrases,state,minutes,Number(settings.newPerDay??settings.newPhrases??8));
+      group=selected.slice();
+      const capacity=Math.max(2,Math.ceil(minutes*1.6));
+      while(selected.length&&group.length<capacity)group.push(...selected.slice(0,capacity-group.length));
+    }
     if(mode===MATCH)group=ordered.slice(0,boardSize);
     if(!group.length){setNotice(mode===QUICK?'You’re caught up. Daily Training has new phrases to practice.':'No phrases available in this selection.');return}
     if(mode===MATCH&&group.length<2){setNotice('Select at least two phrases for a matching board.');return}

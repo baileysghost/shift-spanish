@@ -28,14 +28,22 @@ export default function Offline() {
         ready.active.postMessage("prepare-offline", [channel.port2]);
       } catch { publish("unavailable"); }
     }
-    publish("preparing");
-    void prepare();
+    async function preference() {
+      if(localStorage.getItem("shift-offline") !== "off"){ publish("preparing"); await prepare(); return; }
+      const current=await navigator.serviceWorker.getRegistration("/");
+      if(current?.active?.scriptURL===location.origin+"/sw.js")await current.unregister();
+      for(const name of await caches.keys())if(name.startsWith("shift-spanish-shell-"))await caches.delete(name);
+      publish("disabled");
+    }
+    void preference();
+    window.addEventListener("shift-offline-preference",preference);
     const onOnline = () => {
+      if(localStorage.getItem("shift-offline")==="off")return;
       void registration?.update().catch(() => {});
       void prepare();
     };
     window.addEventListener("online", onOnline);
-    return () => { alive = false; reply?.close(); window.removeEventListener("online", onOnline); };
+    return () => { window.removeEventListener("shift-offline-preference",preference); alive = false; reply?.close(); window.removeEventListener("online", onOnline); };
   }, []);
   return null;
 }

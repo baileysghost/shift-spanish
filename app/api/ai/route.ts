@@ -16,7 +16,7 @@ export async function POST(req:Request){
  if(Number(req.headers.get('content-length'))>32000)return fail('Entry is too long.',413);
  const body=await req.json().catch(()=>null);if(!body||!Object.hasOwn(schemas,body.kind)||typeof body.input!=='string'||!body.input.trim()||body.input.length>12000)return fail('Enter a shorter phrase or conversation.',400);
  if(!process.env.GEMINI_MODEL||!process.env.GEMINI_API_KEY)return fail('Gemini needs a free-tier key and model. Your saved lessons are available.',503);
- const kind=body.kind as Kind,input=body.input.trim();const digest=createHash('sha256').update(JSON.stringify([2,process.env.GEMINI_MODEL,kind,input.normalize().toLowerCase()])).digest('hex');
+ const kind=body.kind as Kind,input=(body.region==="Latin America"?"Prefer broadly understood Latin American Spanish.\n":"Prefer Mexican Spanish as heard in Los Angeles.\n")+body.input.trim();const digest=createHash('sha256').update(JSON.stringify([2,process.env.GEMINI_MODEL,kind,input.normalize().toLowerCase()])).digest('hex');
  const {data,error}=await db.rpc('shift_ai_reserve',{p_digest:digest,p_kind:kind,p_limit:Math.max(0,Math.min(100,Number(process.env.AI_DAILY_LIMIT??25)||0))});
  if(error||!data)return fail('Usage tracking is unavailable. Try again later.',503);
  if(data.cached)return Response.json(data.cached);if(data.limited)return fail('AI request limit reached. Continue with your saved lessons.',429);

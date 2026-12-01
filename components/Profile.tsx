@@ -45,6 +45,7 @@ function metric(label: string, value: string | number) {
   return <div className="card stack" key={label}><span className="eyebrow">{label}</span><strong>{value}</strong></div>;
 }
 export default function Profile({ read, save, phrases, onOpen, onSignOut, owner, usage }: Props) {
+  const [offline,setOffline]=useState(()=>typeof window==="undefined"||localStorage.getItem("shift-offline")!=="off");
   const [prefs, setPrefs] = useState<Preferences>(() => ({...defaults,...(read("settings") as Partial<Preferences> ?? {})}));
   const [corrections, setCorrections] = useState(String(read("conversation.corrections") ?? "Light"));
   const [limit, setLimit] = useState(Number(read("aiLimit") ?? 25));
@@ -131,7 +132,7 @@ export default function Profile({ read, save, phrases, onOpen, onSignOut, owner,
       <label>Your daily request limit<select value={limit} onChange={e=>{const n=Number(e.target.value);setLimit(n);save("aiLimit",n);}}>{Array.from(new Set([0,5,10,15,25,50,100,limit])).sort((a,b)=>a-b).map(n=><option key={n}>{n}</option>)}</select></label>
       <small>The server also enforces a daily ceiling. Provider quotas can be lower.</small>
     </div>
-    <div className="card stack"><h3>Account and data</h3><p>{owner?"Signed in as the app owner.":"Studying on this device."}</p>
+    <div className="card stack"><h3>Account and data</h3><label><span><input type="checkbox" checked={offline} onChange={e=>{const enabled=e.target.checked;setOffline(enabled);localStorage.setItem("shift-offline",enabled?"on":"off");window.dispatchEvent(new Event("shift-offline-preference"));}}/> Download lessons for offline use on this device</span></label><p>{owner?"Signed in as the app owner.":"Studying on this device."}</p>
       <button className="secondary" onClick={()=>onOpen("Phrasebook")}>Phrasebook, export and import</button>
       {owner?<button className="secondary" onClick={onSignOut}>Sign out</button>:<button className="primary" onClick={()=>onOpen("Sign in")}>Sign in</button>}
     </div>

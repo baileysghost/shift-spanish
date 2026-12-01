@@ -51,7 +51,7 @@ export default function Conversation({ai, read, save, onXP}: Props) {
   const [chats, setChats] = useState(() => loadChats(read(historyKey)));
   const [selected, select] = useState<string | null>(() => chats.find(c => !c.finished)?.id ?? null);
   const [scene, setScene] = useState(0);
-  const [level, setLevel] = useState<Level>("Beginner");
+  const [level, setLevel] = useState<Level>(()=>{const level=(read("settings") as {difficulty?:Level}|undefined)?.difficulty;return level&&["Beginner","Intermediate","Advanced"].includes(level)?level:"Beginner"});
   const [style, setStyle] = useState<Style>(() => {
     const pref = read("conversation.corrections");
     return styles.includes(pref as Style) ? pref as Style : "Light";
