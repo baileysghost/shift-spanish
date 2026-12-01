@@ -9,6 +9,7 @@ type Props = {
   save: (key: string, value: unknown) => void;
   phrases: Phrase[];
   onOpen: (mode: string) => void;
+  onSetPassword: (value: string) => Promise<void>;
   onSignOut: () => void;
   owner: boolean;
   usage: Usage | null;
@@ -44,7 +45,10 @@ function timeLabel(ms:number) {
 function metric(label: string, value: string | number) {
   return <div className="card stack" key={label}><span className="eyebrow">{label}</span><strong>{value}</strong></div>;
 }
-export default function Profile({ read, save, phrases, onOpen, onSignOut, owner, usage }: Props) {
+export default function Profile({ read, save, phrases, onOpen, onSignOut, onSetPassword, owner, usage }: Props) {
+  const [password,setPassword]=useState("");
+  const [passwordNotice,setPasswordNotice]=useState("");
+  const [savingPassword,setSavingPassword]=useState(false);
   const [offline,setOffline]=useState(()=>typeof window==="undefined"||localStorage.getItem("shift-offline")!=="off");
   const [prefs, setPrefs] = useState<Preferences>(() => ({...defaults,...(read("settings") as Partial<Preferences> ?? {})}));
   const [corrections, setCorrections] = useState(String(read("conversation.corrections") ?? "Light"));
@@ -134,6 +138,22 @@ export default function Profile({ read, save, phrases, onOpen, onSignOut, owner,
     </div>
     <div className="card stack"><h3>Account and data</h3><label><span><input type="checkbox" checked={offline} onChange={e=>{const enabled=e.target.checked;setOffline(enabled);localStorage.setItem("shift-offline",enabled?"on":"off");window.dispatchEvent(new Event("shift-offline-preference"));}}/> Download lessons for offline use on this device</span></label><p>{owner?"Signed in as the app owner.":"Studying on this device."}</p>
       <button className="secondary" onClick={()=>onOpen("Phrasebook")}>Phrasebook, export and import</button>
+      {owner && <details><summary>Set a sign-in password</summary>
+        <form className="stack" onSubmit={async event=>{
+          event.preventDefault();
+          setSavingPassword(true);
+          try {
+            await onSetPassword(password);
+            setPassword("");
+            setPasswordNotice("Password saved. You can now use it on your other devices.");
+          } catch { setPasswordNotice("Could not save the password. Sign in again and retry."); }
+          finally { setSavingPassword(false); }
+        }}>
+          <label>New password<input type="password" autoComplete="new-password" minLength={8} required value={password} onChange={e=>setPassword(e.target.value)}/></label>
+          <button className="secondary" disabled={savingPassword}>Save password</button>
+          <p role="status">{passwordNotice}</p>
+        </form>
+      </details>}
       {owner?<button className="secondary" onClick={onSignOut}>Sign out</button>:<button className="primary" onClick={()=>onOpen("Sign in")}>Sign in</button>}
     </div>
   </section>;

@@ -1,12 +1,12 @@
 # Shift Spanish
 
-A mobile Spanish practice app for a Los Angeles restaurant worker. The app bundles 300 restaurant phrases and 500 everyday phrases. You can try the curriculum immediately. Sign in to keep your progress, sync between devices, or use private features.
+A mobile Spanish practice app for a Los Angeles restaurant worker. The app bundles 300 restaurant phrases and 500 everyday phrases. You can try the curriculum immediately. Progress saves in your current browser. Sign in to sync your account between devices or use AI features.
 
 ## First shift
 
-1. Open the production site in Safari. Tap the profile icon and request a sign-in email with the approved owner address.
-2. Open the emailed link. If it redirects to the wrong site, request a fresh email, copy the unopened sign-in link, and paste it in **Use a sign-in link on this device** in the app. For seamless links, set the production URL as Supabase Authentication → URL Configuration → Site URL and add it to Redirect URLs.
-3. On iPhone, open Safari’s Share menu, choose **Add to Home Screen**, enable **Open as Web App** if offered, and tap **Add**. Sign in inside the installed app if needed.
+1. Open the production site in your preferred browser and tap Start training. Device practice saves in this browser, separately from your synced account.
+2. For the account workspace, choose Sign in to sync and enter your email and password. A signed-in owner can set a password in Profile under Account and data.
+3. If you need to set your first password, the optional email flow accepts an unopened verification link directly inside the app.
 4. Start Daily Training or try the placement check under Learn. Mark a phrase urgent to prioritize it before your shift. Open Audio Training and configure the playlist before driving. Use a device with an installed Spanish voice. Physical iPhone playback with the screen locked has not been verified.
 
 ## Deployment and costs
@@ -15,7 +15,7 @@ GitHub main deploys to the dedicated Vercel Hobby project. The dedicated Supabas
 
 ## Data and authentication
 
-The dedicated project's registration trigger permits only an email preconfigured by its administrator. Email verification and an owner check guard private reads and writes. A public visitor can study the bundled curriculum in transient memory. Their practice is discarded on refresh. An authenticated owner’s IndexedDB cache supports offline practice on a trusted device. Explicit sign-out removes the local owner cache. Offline speech depends on the available device voices. Browser speech recognition can require internet access.
+The dedicated project's registration trigger permits only an email preconfigured by its administrator. Email verification and an owner check guard private reads and writes. A public visitor can study the bundled curriculum with progress saved locally in IndexedDB. An authenticated owner’s IndexedDB cache supports offline practice on a trusted device. Explicit sign-out removes the local owner cache. Offline speech depends on the available device voices. Browser speech recognition can require internet access.
 
 SQL migrations live in supabase/migrations. An administrator provisions exactly one email in shift_private.owner. The production address is deliberately absent from source control. Run scripts/seed.mjs after changing the curriculum, then apply supabase/seed.sql. Re-running the seed upserts by stable ID. Study documents hold owner settings, phrase edits, FSRS cards, attempts, journals, chat history, game records and progression. Each document has a version for optimistic concurrency. Concurrent additions merge, conflicting fields prefer the local edit and scheduling state prefers the most recent review. Failed writes stay queued. Private AI tables store cache entries and usage events.
 

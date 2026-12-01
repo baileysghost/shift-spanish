@@ -21,9 +21,9 @@ export function reconcile(base:any,local:any,remote:any):any{
 export class StudyStore {
  docs:Record<string,Doc>={};private writes=Promise.resolve();private syncing=false;private active=true;
  constructor(public uid:string,private db:SupabaseClient|null,private change:()=>void,private status:(s:string)=>void){}
- async load(){if(this.uid!=='guest')this.docs=await get('shift:'+this.uid)||{};this.change()}
+ async load(){this.docs=await get('shift:'+this.uid)||{};this.change()}
  read=(k:string)=>this.docs[k]?.value;
- private persist(){if(this.uid==='guest'||!this.active)return Promise.resolve();const snap=structuredClone(this.docs);this.writes=this.writes.catch(()=>{}).then(()=>set('shift:'+this.uid,snap));return this.writes;}
+ private persist(){if(!this.active)return Promise.resolve();const snap=structuredClone(this.docs);this.writes=this.writes.catch(()=>{}).then(()=>set('shift:'+this.uid,snap));return this.writes;}
  save=(key:string,value:any)=>{if(!this.active)return;const prior=this.docs[key];this.docs[key]={value,version:crypto.randomUUID(),baseVersion:prior?.baseVersion??null,base:prior?.base??null,dirty:true};this.change();void this.persist().then(()=>this.sync()).catch(()=>this.status('Device storage unavailable'));};
  async close(clear=false){this.active=false;await this.writes.catch(()=>{});if(clear)await del('shift:'+this.uid);}
  async sync(){
